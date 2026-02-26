@@ -1,0 +1,314 @@
+{
+  "lastUpdated": "2026-02-06T16:25:43.727Z",
+  "description": "State contractor prequalification requirements for public agency construction (Phase 1: DOTs)",
+  "phase": 1,
+  "coverage": "State DOTs only",
+  "states": {
+    "AL": {
+      "name": "Alabama",
+      "file": "AL.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "AK": {
+      "name": "Alaska",
+      "file": "AK.json",
+      "agencyCount": 1,
+      "hasPrequalification": false
+    },
+    "AZ": {
+      "name": "Arizona",
+      "file": "AZ.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "AR": {
+      "name": "Arkansas",
+      "file": "AR.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "CA": {
+      "name": "California",
+      "file": "CA.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "CO": {
+      "name": "Colorado",
+      "file": "CO.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "CT": {
+      "name": "Connecticut",
+      "file": "CT.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "DE": {
+      "name": "Delaware",
+      "file": "DE.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "DC": {
+      "name": "District of Columbia",
+      "file": "DC.json",
+      "agencyCount": 1,
+      "hasPrequalification": false
+    },
+    "FL": {
+      "name": "Florida",
+      "file": "FL.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "GA": {
+      "name": "Georgia",
+      "file": "GA.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "HI": {
+      "name": "Hawaii",
+      "file": "HI.json",
+      "agencyCount": 1,
+      "hasPrequalification": false
+    },
+    "ID": {
+      "name": "Idaho",
+      "file": "ID.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "IL": {
+      "name": "Illinois",
+      "file": "IL.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "IN": {
+      "name": "Indiana",
+      "file": "IN.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "IA": {
+      "name": "Iowa",
+      "file": "IA.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "KS": {
+      "name": "Kansas",
+      "file": "KS.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "KY": {
+      "name": "Kentucky",
+      "file": "KY.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "LA": {
+      "name": "Louisiana",
+      "file": "LA.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "ME": {
+      "name": "Maine",
+      "file": "ME.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "MD": {
+      "name": "Maryland",
+      "file": "MD.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "MA": {
+      "name": "Massachusetts",
+      "file": "MA.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "MI": {
+      "name": "Michigan",
+      "file": "MI.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "MN": {
+      "name": "Minnesota",
+      "file": "MN.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "MS": {
+      "name": "Mississippi",
+      "file": "MS.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "MO": {
+      "name": "Missouri",
+      "file": "MO.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "MT": {
+      "name": "Montana",
+      "file": "MT.json",
+      "agencyCount": 1,
+      "hasPrequalification": false
+    },
+    "NE": {
+      "name": "Nebraska",
+      "file": "NE.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "NV": {
+      "name": "Nevada",
+      "file": "NV.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "NH": {
+      "name": "New Hampshire",
+      "file": "NH.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "NJ": {
+      "name": "New Jersey",
+      "file": "NJ.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "NM": {
+      "name": "New Mexico",
+      "file": "NM.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "NY": {
+      "name": "New York",
+      "file": "NY.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "NC": {
+      "name": "North Carolina",
+      "file": "NC.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "ND": {
+      "name": "North Dakota",
+      "file": "ND.json",
+      "agencyCount": 1,
+      "hasPrequalification": false
+    },
+    "OH": {
+      "name": "Ohio",
+      "file": "OH.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "OK": {
+      "name": "Oklahoma",
+      "file": "OK.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "OR": {
+      "name": "Oregon",
+      "file": "OR.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "PA": {
+      "name": "Pennsylvania",
+      "file": "PA.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "RI": {
+      "name": "Rhode Island",
+      "file": "RI.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "SC": {
+      "name": "South Carolina",
+      "file": "SC.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "SD": {
+      "name": "South Dakota",
+      "file": "SD.json",
+      "agencyCount": 1,
+      "hasPrequalification": false
+    },
+    "TN": {
+      "name": "Tennessee",
+      "file": "TN.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "TX": {
+      "name": "Texas",
+      "file": "TX.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "UT": {
+      "name": "Utah",
+      "file": "UT.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "VT": {
+      "name": "Vermont",
+      "file": "VT.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "VA": {
+      "name": "Virginia",
+      "file": "VA.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "WA": {
+      "name": "Washington",
+      "file": "WA.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "WV": {
+      "name": "West Virginia",
+      "file": "WV.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "WI": {
+      "name": "Wisconsin",
+      "file": "WI.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    },
+    "WY": {
+      "name": "Wyoming",
+      "file": "WY.json",
+      "agencyCount": 1,
+      "hasPrequalification": true
+    }
+  }
+}

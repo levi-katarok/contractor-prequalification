@@ -1,0 +1,43 @@
+{
+  "state": "WA",
+  "stateName": "Washington",
+  "agencies": [
+    {
+      "agencyName": "Washington State Department of Transportation",
+      "abbreviation": "WSDOT",
+      "isRequired": true,
+      "threshold": "$0",
+      "thresholdValue": 0,
+      "thresholdDescription": "Required for all WSDOT contracts",
+      "programTypes": [
+        "Standard Prequalification"
+      ],
+      "bondingRequired": true,
+      "bondingDescription": "Bid bond (5%), performance and payment bonds",
+      "capacityFormula": "Maximum bidding capacity from financial review",
+      "requiredDocuments": [
+        "CPA-audited financial statement",
+        "Prequalification application",
+        "Experience record",
+        "WA contractor license"
+      ],
+      "renewalFrequency": "Annual",
+      "applicationUrl": "https://wsdot.wa.gov/business-wsdot/how-do-business-us/contractor-prequalification",
+      "contactEmail": null,
+      "processingTime": "30 days",
+      "workCategories": [
+        "Highway",
+        "Bridge",
+        "Traffic",
+        "Electrical",
+        "Landscape",
+        "Guardrail"
+      ],
+      "sourceUrl": "https://wsdot.wa.gov/business-wsdot/how-do-business-us/contractor-prequalification",
+      "notes": "WSDOT requires prequalification for all prime contractors. Washington also requires a state contractor license.",
+      "agencyType": "dot",
+      "lastChecked": "2026-02-06"
+    }
+  ],
+  "lastChecked": "2026-02-06"
+}

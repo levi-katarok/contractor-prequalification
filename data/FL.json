@@ -1,0 +1,45 @@
+{
+  "state": "FL",
+  "stateName": "Florida",
+  "agencies": [
+    {
+      "agencyName": "Florida Department of Transportation",
+      "abbreviation": "FDOT",
+      "isRequired": true,
+      "threshold": "$0",
+      "thresholdValue": 0,
+      "thresholdDescription": "Required for all FDOT contracts",
+      "programTypes": [
+        "Standard Prequalification"
+      ],
+      "bondingRequired": true,
+      "bondingDescription": "Bid bond (5%), performance and payment bonds (100%)",
+      "capacityFormula": "Maximum capacity rating = adjusted current ratio x net worth factor",
+      "requiredDocuments": [
+        "CPA-audited financial statement",
+        "Application for qualification",
+        "Experience record",
+        "Equipment schedule"
+      ],
+      "renewalFrequency": "Annual (18-month cycle)",
+      "applicationUrl": "https://www.fdot.gov/contracts/prequalification/",
+      "contactEmail": "prequalification@dot.state.fl.us",
+      "processingTime": "30-45 days",
+      "workCategories": [
+        "Grading",
+        "Paving",
+        "Structures",
+        "Minor Bridges",
+        "Electrical",
+        "Signalization",
+        "Landscaping",
+        "Fencing"
+      ],
+      "sourceUrl": "https://www.fdot.gov/contracts/prequalification/",
+      "notes": "FDOT requires prequalification for all prime contractors. The qualification rating determines the maximum contract size a contractor can bid on.",
+      "agencyType": "dot",
+      "lastChecked": "2026-02-06"
+    }
+  ],
+  "lastChecked": "2026-02-06"
+}

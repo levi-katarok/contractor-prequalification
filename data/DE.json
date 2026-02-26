@@ -1,0 +1,40 @@
+{
+  "state": "DE",
+  "stateName": "Delaware",
+  "agencies": [
+    {
+      "agencyName": "Delaware Department of Transportation",
+      "abbreviation": "DelDOT",
+      "isRequired": true,
+      "threshold": "$0",
+      "thresholdValue": 0,
+      "thresholdDescription": "Required for DelDOT contracts",
+      "programTypes": [
+        "Standard Prequalification"
+      ],
+      "bondingRequired": true,
+      "bondingDescription": "Performance and payment bonds",
+      "capacityFormula": "Based on financial statement review",
+      "requiredDocuments": [
+        "CPA-audited financial statement",
+        "Experience questionnaire",
+        "Equipment list"
+      ],
+      "renewalFrequency": "Annual",
+      "applicationUrl": "https://deldot.gov/Business/prequalification/",
+      "contactEmail": null,
+      "processingTime": "30 days",
+      "workCategories": [
+        "Highway",
+        "Bridge",
+        "Traffic",
+        "Utility"
+      ],
+      "sourceUrl": "https://deldot.gov/Business/prequalification/",
+      "notes": "DelDOT requires contractor prequalification for bidding on state highway projects.",
+      "agencyType": "dot",
+      "lastChecked": "2026-02-06"
+    }
+  ],
+  "lastChecked": "2026-02-06"
+}

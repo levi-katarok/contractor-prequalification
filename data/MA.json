@@ -1,0 +1,41 @@
+{
+  "state": "MA",
+  "stateName": "Massachusetts",
+  "agencies": [
+    {
+      "agencyName": "Massachusetts Department of Transportation",
+      "abbreviation": "MassDOT",
+      "isRequired": true,
+      "threshold": "$0",
+      "thresholdValue": 0,
+      "thresholdDescription": "Required for MassDOT highway contracts",
+      "programTypes": [
+        "Standard Prequalification"
+      ],
+      "bondingRequired": true,
+      "bondingDescription": "Bid bond, performance and payment bonds",
+      "capacityFormula": "Single project limit and aggregate capacity based on financial review",
+      "requiredDocuments": [
+        "CPA-audited financial statement",
+        "DCAMM certificate of eligibility",
+        "Experience record",
+        "Update statement"
+      ],
+      "renewalFrequency": "Annual",
+      "applicationUrl": "https://www.mass.gov/highway-prequalification",
+      "contactEmail": null,
+      "processingTime": "30-60 days",
+      "workCategories": [
+        "Highway",
+        "Bridge",
+        "Traffic",
+        "Electrical"
+      ],
+      "sourceUrl": "https://www.mass.gov/highway-prequalification",
+      "notes": "MassDOT requires prequalification through the Division of Capital Asset Management and Maintenance (DCAMM) system.",
+      "agencyType": "dot",
+      "lastChecked": "2026-02-06"
+    }
+  ],
+  "lastChecked": "2026-02-06"
+}

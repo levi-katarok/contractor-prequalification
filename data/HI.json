@@ -1,0 +1,32 @@
+{
+  "state": "HI",
+  "stateName": "Hawaii",
+  "agencies": [
+    {
+      "agencyName": "Hawaii Department of Transportation",
+      "abbreviation": "HDOT",
+      "isRequired": false,
+      "threshold": null,
+      "thresholdValue": null,
+      "thresholdDescription": "Not required; uses contractor licensing and bonding",
+      "programTypes": [],
+      "bondingRequired": true,
+      "bondingDescription": "Performance and payment bonds required",
+      "capacityFormula": null,
+      "requiredDocuments": [
+        "Hawaii contractor license",
+        "Bid bond"
+      ],
+      "renewalFrequency": null,
+      "applicationUrl": null,
+      "contactEmail": null,
+      "processingTime": null,
+      "workCategories": [],
+      "sourceUrl": "https://hidot.hawaii.gov/",
+      "notes": "Hawaii does not require DOT prequalification. Contractors must hold a valid Hawaii contractor license.",
+      "agencyType": "dot",
+      "lastChecked": "2026-02-06"
+    }
+  ],
+  "lastChecked": "2026-02-06"
+}

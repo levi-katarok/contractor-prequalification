@@ -1,0 +1,32 @@
+{
+  "state": "ND",
+  "stateName": "North Dakota",
+  "agencies": [
+    {
+      "agencyName": "North Dakota Department of Transportation",
+      "abbreviation": "NDDOT",
+      "isRequired": false,
+      "threshold": null,
+      "thresholdValue": null,
+      "thresholdDescription": "Not required; bonding-based qualification",
+      "programTypes": [],
+      "bondingRequired": true,
+      "bondingDescription": "Bid bond, performance and payment bonds",
+      "capacityFormula": null,
+      "requiredDocuments": [
+        "Bid bond",
+        "ND contractor license"
+      ],
+      "renewalFrequency": null,
+      "applicationUrl": null,
+      "contactEmail": null,
+      "processingTime": null,
+      "workCategories": [],
+      "sourceUrl": "https://www.dot.nd.gov/business/contractors.htm",
+      "notes": "North Dakota DOT does not have a formal prequalification program. Contractors qualify through bonding and licensing.",
+      "agencyType": "dot",
+      "lastChecked": "2026-02-06"
+    }
+  ],
+  "lastChecked": "2026-02-06"
+}

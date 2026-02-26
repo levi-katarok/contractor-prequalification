@@ -1,0 +1,42 @@
+{
+  "state": "CT",
+  "stateName": "Connecticut",
+  "agencies": [
+    {
+      "agencyName": "Connecticut Department of Transportation",
+      "abbreviation": "CTDOT",
+      "isRequired": true,
+      "threshold": "$0",
+      "thresholdValue": 0,
+      "thresholdDescription": "Required for all CTDOT contracts",
+      "programTypes": [
+        "Standard Prequalification"
+      ],
+      "bondingRequired": true,
+      "bondingDescription": "Performance and payment bonds",
+      "capacityFormula": "Maximum capacity based on financial resources and experience",
+      "requiredDocuments": [
+        "CPA-audited financial statement",
+        "Experience record",
+        "Equipment list",
+        "Key personnel information"
+      ],
+      "renewalFrequency": "Annual",
+      "applicationUrl": "https://portal.ct.gov/DOT/Construction/Construction/Prequalification",
+      "contactEmail": null,
+      "processingTime": "30-45 days",
+      "workCategories": [
+        "Highway",
+        "Bridge",
+        "Traffic Signal",
+        "Electrical",
+        "Landscaping"
+      ],
+      "sourceUrl": "https://portal.ct.gov/DOT/Construction/Construction/Prequalification",
+      "notes": "CTDOT requires prequalification for all prime contractors. Prequalification categories align with work types.",
+      "agencyType": "dot",
+      "lastChecked": "2026-02-06"
+    }
+  ],
+  "lastChecked": "2026-02-06"
+}

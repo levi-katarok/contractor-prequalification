@@ -1,0 +1,42 @@
+{
+  "state": "MO",
+  "stateName": "Missouri",
+  "agencies": [
+    {
+      "agencyName": "Missouri Department of Transportation",
+      "abbreviation": "MoDOT",
+      "isRequired": true,
+      "threshold": "$0",
+      "thresholdValue": 0,
+      "thresholdDescription": "Required for MoDOT contracts",
+      "programTypes": [
+        "Standard Prequalification"
+      ],
+      "bondingRequired": true,
+      "bondingDescription": "Bid bond, performance and payment bonds",
+      "capacityFormula": "Maximum capacity from financial review and experience rating",
+      "requiredDocuments": [
+        "CPA-audited financial statement",
+        "Prequalification application",
+        "Experience record"
+      ],
+      "renewalFrequency": "Annual",
+      "applicationUrl": "https://www.modot.org/prequalification-contractors",
+      "contactEmail": null,
+      "processingTime": "30 days",
+      "workCategories": [
+        "Grading",
+        "Paving",
+        "Structures",
+        "Traffic",
+        "Electrical",
+        "Guardrail"
+      ],
+      "sourceUrl": "https://www.modot.org/prequalification-contractors",
+      "notes": "MoDOT requires prequalification for all prime contractors bidding on state highway construction projects.",
+      "agencyType": "dot",
+      "lastChecked": "2026-02-06"
+    }
+  ],
+  "lastChecked": "2026-02-06"
+}

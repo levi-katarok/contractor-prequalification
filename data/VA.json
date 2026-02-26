@@ -1,0 +1,44 @@
+{
+  "state": "VA",
+  "stateName": "Virginia",
+  "agencies": [
+    {
+      "agencyName": "Virginia Department of Transportation",
+      "abbreviation": "VDOT",
+      "isRequired": true,
+      "threshold": "$0",
+      "thresholdValue": 0,
+      "thresholdDescription": "Required for all VDOT contracts",
+      "programTypes": [
+        "Standard Prequalification"
+      ],
+      "bondingRequired": true,
+      "bondingDescription": "Bid bond, performance and payment bonds",
+      "capacityFormula": "Maximum capacity based on financial review and past performance",
+      "requiredDocuments": [
+        "CPA-audited financial statement",
+        "Prequalification application",
+        "Experience record",
+        "Equipment schedule",
+        "Safety record"
+      ],
+      "renewalFrequency": "Annual",
+      "applicationUrl": "https://www.virginiadot.org/business/const/prequalification.asp",
+      "contactEmail": null,
+      "processingTime": "30-45 days",
+      "workCategories": [
+        "Highway",
+        "Bridge",
+        "Traffic Signal",
+        "Electrical",
+        "Landscaping",
+        "Painting"
+      ],
+      "sourceUrl": "https://www.virginiadot.org/business/const/prequalification.asp",
+      "notes": "VDOT requires prequalification for all prime contractors. Virginia has a comprehensive classification system.",
+      "agencyType": "dot",
+      "lastChecked": "2026-02-06"
+    }
+  ],
+  "lastChecked": "2026-02-06"
+}

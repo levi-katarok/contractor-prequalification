@@ -1,0 +1,31 @@
+{
+  "state": "DC",
+  "stateName": "District of Columbia",
+  "agencies": [
+    {
+      "agencyName": "District of Columbia Department of Transportation",
+      "abbreviation": "DDOT",
+      "isRequired": false,
+      "threshold": null,
+      "thresholdValue": null,
+      "thresholdDescription": "Not required; uses bonding and CBE certification programs",
+      "programTypes": [],
+      "bondingRequired": true,
+      "bondingDescription": "Bid bond, performance bond, payment bond",
+      "capacityFormula": null,
+      "requiredDocuments": [
+        "Bid bond"
+      ],
+      "renewalFrequency": null,
+      "applicationUrl": null,
+      "contactEmail": null,
+      "processingTime": null,
+      "workCategories": [],
+      "sourceUrl": "https://ddot.dc.gov/",
+      "notes": "DC does not have a formal DOT prequalification program. Contractors qualify through bonding and relevant certifications (CBE, DBE).",
+      "agencyType": "dot",
+      "lastChecked": "2026-02-06"
+    }
+  ],
+  "lastChecked": "2026-02-06"
+}

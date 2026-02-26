@@ -1,0 +1,40 @@
+{
+  "state": "IA",
+  "stateName": "Iowa",
+  "agencies": [
+    {
+      "agencyName": "Iowa Department of Transportation",
+      "abbreviation": "Iowa DOT",
+      "isRequired": true,
+      "threshold": "$0",
+      "thresholdValue": 0,
+      "thresholdDescription": "Required for all Iowa DOT contracts",
+      "programTypes": [
+        "Standard Prequalification"
+      ],
+      "bondingRequired": true,
+      "bondingDescription": "Bid bond, performance and payment bonds",
+      "capacityFormula": "Work rating formula based on net current assets",
+      "requiredDocuments": [
+        "CPA-audited financial statement",
+        "Experience questionnaire",
+        "Equipment list"
+      ],
+      "renewalFrequency": "Annual",
+      "applicationUrl": "https://iowadot.gov/contracts/prequalification",
+      "contactEmail": null,
+      "processingTime": "30 days",
+      "workCategories": [
+        "Grading",
+        "Paving",
+        "Structures",
+        "Miscellaneous"
+      ],
+      "sourceUrl": "https://iowadot.gov/contracts/prequalification",
+      "notes": "Iowa DOT requires prequalification for prime contractors on all state highway projects.",
+      "agencyType": "dot",
+      "lastChecked": "2026-02-06"
+    }
+  ],
+  "lastChecked": "2026-02-06"
+}

@@ -1,0 +1,41 @@
+{
+  "state": "LA",
+  "stateName": "Louisiana",
+  "agencies": [
+    {
+      "agencyName": "Louisiana Department of Transportation and Development",
+      "abbreviation": "LaDOTD",
+      "isRequired": true,
+      "threshold": "$0",
+      "thresholdValue": 0,
+      "thresholdDescription": "Required for all LaDOTD contracts",
+      "programTypes": [
+        "Standard Prequalification"
+      ],
+      "bondingRequired": true,
+      "bondingDescription": "Bid bond, performance and payment bonds",
+      "capacityFormula": "Bidding capacity based on financial data",
+      "requiredDocuments": [
+        "CPA-audited financial statement",
+        "Experience questionnaire",
+        "Equipment list",
+        "License verification"
+      ],
+      "renewalFrequency": "Annual",
+      "applicationUrl": "https://wwwsp.dotd.la.gov/Inside_LaDOTD/Divisions/Administration/ContractServices/Pages/Prequalification.aspx",
+      "contactEmail": null,
+      "processingTime": "30 days",
+      "workCategories": [
+        "Highway",
+        "Bridge",
+        "Traffic",
+        "Drainage"
+      ],
+      "sourceUrl": "https://wwwsp.dotd.la.gov/Inside_LaDOTD/Divisions/Administration/ContractServices/Pages/Prequalification.aspx",
+      "notes": "LaDOTD requires prequalification for all prime contractors. Louisiana also requires a state contractor license.",
+      "agencyType": "dot",
+      "lastChecked": "2026-02-06"
+    }
+  ],
+  "lastChecked": "2026-02-06"
+}

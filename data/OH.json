@@ -1,0 +1,43 @@
+{
+  "state": "OH",
+  "stateName": "Ohio",
+  "agencies": [
+    {
+      "agencyName": "Ohio Department of Transportation",
+      "abbreviation": "ODOT",
+      "isRequired": true,
+      "threshold": "$0",
+      "thresholdValue": 0,
+      "thresholdDescription": "Required for all ODOT contracts",
+      "programTypes": [
+        "Standard Prequalification"
+      ],
+      "bondingRequired": true,
+      "bondingDescription": "Bid bond, performance and payment bonds",
+      "capacityFormula": "Work capacity rating based on current assets and experience factor",
+      "requiredDocuments": [
+        "CPA-audited financial statement",
+        "Prequalification application",
+        "Experience record",
+        "Equipment list"
+      ],
+      "renewalFrequency": "Annual",
+      "applicationUrl": "https://www.transportation.ohio.gov/working/doing-business/prequalification",
+      "contactEmail": null,
+      "processingTime": "30-45 days",
+      "workCategories": [
+        "Highway",
+        "Bridge",
+        "Traffic",
+        "Electrical",
+        "Painting",
+        "Landscaping"
+      ],
+      "sourceUrl": "https://www.transportation.ohio.gov/working/doing-business/prequalification",
+      "notes": "ODOT requires prequalification for all prime contractors on state highway projects.",
+      "agencyType": "dot",
+      "lastChecked": "2026-02-06"
+    }
+  ],
+  "lastChecked": "2026-02-06"
+}

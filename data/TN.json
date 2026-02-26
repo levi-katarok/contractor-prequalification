@@ -1,0 +1,42 @@
+{
+  "state": "TN",
+  "stateName": "Tennessee",
+  "agencies": [
+    {
+      "agencyName": "Tennessee Department of Transportation",
+      "abbreviation": "TDOT",
+      "isRequired": true,
+      "threshold": "$0",
+      "thresholdValue": 0,
+      "thresholdDescription": "Required for all TDOT contracts",
+      "programTypes": [
+        "Standard Prequalification"
+      ],
+      "bondingRequired": true,
+      "bondingDescription": "Bid bond, performance and payment bonds",
+      "capacityFormula": "Maximum capacity based on financial statement and experience",
+      "requiredDocuments": [
+        "CPA-audited financial statement",
+        "Prequalification application",
+        "Experience record"
+      ],
+      "renewalFrequency": "Annual",
+      "applicationUrl": "https://www.tn.gov/tdot/tdot-construction-division/tdot-prequalification-and-contracting.html",
+      "contactEmail": null,
+      "processingTime": "30 days",
+      "workCategories": [
+        "Grading",
+        "Paving",
+        "Structures",
+        "Traffic",
+        "Electrical",
+        "Guardrail"
+      ],
+      "sourceUrl": "https://www.tn.gov/tdot/tdot-construction-division/tdot-prequalification-and-contracting.html",
+      "notes": "TDOT requires prequalification for all prime contractors on state highway projects.",
+      "agencyType": "dot",
+      "lastChecked": "2026-02-06"
+    }
+  ],
+  "lastChecked": "2026-02-06"
+}

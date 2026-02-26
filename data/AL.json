@@ -1,0 +1,44 @@
+{
+  "state": "AL",
+  "stateName": "Alabama",
+  "agencies": [
+    {
+      "agencyName": "Alabama Department of Transportation",
+      "abbreviation": "ALDOT",
+      "isRequired": true,
+      "threshold": "$0",
+      "thresholdValue": 0,
+      "thresholdDescription": "Required for all ALDOT contracts",
+      "programTypes": [
+        "Standard Prequalification"
+      ],
+      "bondingRequired": true,
+      "bondingDescription": "Performance and payment bonds required",
+      "capacityFormula": "Based on financial statement and experience rating",
+      "requiredDocuments": [
+        "CPA-audited financial statement",
+        "Equipment list",
+        "Experience record",
+        "Key personnel resumes"
+      ],
+      "renewalFrequency": "Annual",
+      "applicationUrl": "https://www.dot.state.al.us/conweb/prequalification.htm",
+      "contactEmail": "prequalification@dot.state.al.us",
+      "processingTime": "30-45 days",
+      "workCategories": [
+        "Bridge",
+        "Grading",
+        "Paving",
+        "Traffic",
+        "Utility",
+        "Guardrail",
+        "Landscaping"
+      ],
+      "sourceUrl": "https://www.dot.state.al.us/conweb/prequalification.htm",
+      "notes": "ALDOT requires prequalification for all bidders on state highway projects. Capacity is based on a formula using current assets and experience.",
+      "agencyType": "dot",
+      "lastChecked": "2026-02-06"
+    }
+  ],
+  "lastChecked": "2026-02-06"
+}

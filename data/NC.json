@@ -1,0 +1,43 @@
+{
+  "state": "NC",
+  "stateName": "North Carolina",
+  "agencies": [
+    {
+      "agencyName": "North Carolina Department of Transportation",
+      "abbreviation": "NCDOT",
+      "isRequired": true,
+      "threshold": "$0",
+      "thresholdValue": 0,
+      "thresholdDescription": "Required for all NCDOT contracts",
+      "programTypes": [
+        "Standard Prequalification"
+      ],
+      "bondingRequired": true,
+      "bondingDescription": "Bid bond, performance and payment bonds",
+      "capacityFormula": "Bidding capacity based on financial statement and experience",
+      "requiredDocuments": [
+        "CPA-audited financial statement",
+        "Prequalification application",
+        "Experience record",
+        "Equipment schedule"
+      ],
+      "renewalFrequency": "Annual",
+      "applicationUrl": "https://connect.ncdot.gov/letting/Pages/Prequalification.aspx",
+      "contactEmail": null,
+      "processingTime": "30 days",
+      "workCategories": [
+        "Grading",
+        "Paving",
+        "Structures",
+        "Traffic",
+        "Electrical",
+        "Guardrail"
+      ],
+      "sourceUrl": "https://connect.ncdot.gov/letting/Pages/Prequalification.aspx",
+      "notes": "NCDOT requires prequalification for all prime contractors on state highway projects.",
+      "agencyType": "dot",
+      "lastChecked": "2026-02-06"
+    }
+  ],
+  "lastChecked": "2026-02-06"
+}

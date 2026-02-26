@@ -1,0 +1,40 @@
+{
+  "state": "MS",
+  "stateName": "Mississippi",
+  "agencies": [
+    {
+      "agencyName": "Mississippi Department of Transportation",
+      "abbreviation": "MDOT",
+      "isRequired": true,
+      "threshold": "$0",
+      "thresholdValue": 0,
+      "thresholdDescription": "Required for MDOT contracts",
+      "programTypes": [
+        "Standard Prequalification"
+      ],
+      "bondingRequired": true,
+      "bondingDescription": "Performance and payment bonds",
+      "capacityFormula": "Bidding capacity based on financial statement",
+      "requiredDocuments": [
+        "CPA-audited financial statement",
+        "Experience record",
+        "Equipment list"
+      ],
+      "renewalFrequency": "Annual",
+      "applicationUrl": "https://mdot.ms.gov/portal/contractor_prequalification",
+      "contactEmail": null,
+      "processingTime": "30 days",
+      "workCategories": [
+        "Highway",
+        "Bridge",
+        "Traffic",
+        "Maintenance"
+      ],
+      "sourceUrl": "https://mdot.ms.gov/portal/contractor_prequalification",
+      "notes": "Mississippi DOT requires prequalification for all prime contractors on state highway projects.",
+      "agencyType": "dot",
+      "lastChecked": "2026-02-06"
+    }
+  ],
+  "lastChecked": "2026-02-06"
+}

@@ -1,0 +1,40 @@
+{
+  "state": "WY",
+  "stateName": "Wyoming",
+  "agencies": [
+    {
+      "agencyName": "Wyoming Department of Transportation",
+      "abbreviation": "WYDOT",
+      "isRequired": true,
+      "threshold": "$0",
+      "thresholdValue": 0,
+      "thresholdDescription": "Required for WYDOT contracts",
+      "programTypes": [
+        "Standard Prequalification"
+      ],
+      "bondingRequired": true,
+      "bondingDescription": "Bid bond, performance and payment bonds",
+      "capacityFormula": "Bidding capacity from financial review",
+      "requiredDocuments": [
+        "CPA-audited financial statement",
+        "Prequalification application",
+        "Experience record"
+      ],
+      "renewalFrequency": "Annual",
+      "applicationUrl": "https://www.dot.state.wy.us/home/engineering_technical/construction/prequalification.html",
+      "contactEmail": null,
+      "processingTime": "30 days",
+      "workCategories": [
+        "Highway",
+        "Bridge",
+        "Traffic",
+        "Maintenance"
+      ],
+      "sourceUrl": "https://www.dot.state.wy.us/home/engineering_technical/construction/prequalification.html",
+      "notes": "WYDOT requires prequalification for prime contractors on state highway projects.",
+      "agencyType": "dot",
+      "lastChecked": "2026-02-06"
+    }
+  ],
+  "lastChecked": "2026-02-06"
+}

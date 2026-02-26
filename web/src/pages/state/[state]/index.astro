@@ -1,0 +1,203 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import { promises as fs } from 'fs';
+import path from 'path';
+
+export async function getStaticPaths() {
+  const dataDir = path.join(process.cwd(), '..', 'data');
+
+  try {
+    const files = await fs.readdir(dataDir);
+    const stateFiles = files.filter(f => f.endsWith('.json') && f !== 'index.json');
+
+    return stateFiles.map(file => {
+      const state = file.replace('.json', '').toLowerCase();
+      return { params: { state } };
+    });
+  } catch (e) {
+    return [];
+  }
+}
+
+const { state } = Astro.params;
+const stateUpper = state?.toUpperCase() || '';
+
+// State name lookup
+const stateNames: Record<string, string> = {
+  'AL': 'Alabama', 'AK': 'Alaska', 'AZ': 'Arizona', 'AR': 'Arkansas', 'CA': 'California',
+  'CO': 'Colorado', 'CT': 'Connecticut', 'DE': 'Delaware', 'DC': 'District of Columbia', 'FL': 'Florida',
+  'GA': 'Georgia', 'HI': 'Hawaii', 'ID': 'Idaho', 'IL': 'Illinois', 'IN': 'Indiana',
+  'IA': 'Iowa', 'KS': 'Kansas', 'KY': 'Kentucky', 'LA': 'Louisiana', 'ME': 'Maine',
+  'MD': 'Maryland', 'MA': 'Massachusetts', 'MI': 'Michigan', 'MN': 'Minnesota', 'MS': 'Mississippi',
+  'MO': 'Missouri', 'MT': 'Montana', 'NE': 'Nebraska', 'NV': 'Nevada', 'NH': 'New Hampshire',
+  'NJ': 'New Jersey', 'NM': 'New Mexico', 'NY': 'New York', 'NC': 'North Carolina', 'ND': 'North Dakota',
+  'OH': 'Ohio', 'OK': 'Oklahoma', 'OR': 'Oregon', 'PA': 'Pennsylvania',
+  'RI': 'Rhode Island', 'SC': 'South Carolina', 'SD': 'South Dakota', 'TN': 'Tennessee', 'TX': 'Texas',
+  'UT': 'Utah', 'VT': 'Vermont', 'VA': 'Virginia', 'WA': 'Washington',
+  'WV': 'West Virginia', 'WI': 'Wisconsin', 'WY': 'Wyoming'
+};
+
+const stateName = stateNames[stateUpper] || stateUpper;
+
+// Load state data
+const dataDir = path.join(process.cwd(), '..', 'data');
+let stateData: any = { state: stateUpper, agencies: [] };
+
+try {
+  const dataPath = path.join(dataDir, `${stateUpper}.json`);
+  const content = await fs.readFile(dataPath, 'utf-8');
+  stateData = JSON.parse(content);
+} catch (e) {
+  // File doesn't exist
+}
+
+const agencies = stateData.agencies || [];
+const hasPrequal = agencies.some((a: any) => a.isRequired);
+---
+
+<Layout title={`${stateName} Contractor Prequalification`} description={`Contractor prequalification requirements for ${stateName} DOT and public agencies.`}>
+  <!-- Breadcrumb -->
+  <nav class="text-sm text-stone-500 mb-8">
+    <a href="/" class="hover:text-stone-900 underline">Home</a>
+    <span class="mx-2">/</span>
+    <span class="text-stone-700">{stateName}</span>
+  </nav>
+
+  <!-- Header -->
+  <header class="mb-12">
+    <h1 class="font-serif text-4xl text-stone-900 mb-2">
+      {stateName}
+    </h1>
+    <div class="flex items-center gap-4 mt-3">
+      <span class={`inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-sm font-medium ${hasPrequal ? 'bg-green-100 text-green-800' : 'bg-stone-100 text-stone-600'}`}>
+        <span class={`w-2 h-2 rounded-full ${hasPrequal ? 'bg-green-600' : 'bg-stone-400'}`}></span>
+        {hasPrequal ? 'Has prequalification program' : 'No formal prequalification'}
+      </span>
+      <span class="text-sm text-stone-500">
+        {agencies.length} {agencies.length === 1 ? 'agency' : 'agencies'}
+      </span>
+    </div>
+  </header>
+
+  <!-- Agencies -->
+  {agencies.map((agency: any) => (
+    <section class="mb-10">
+      <h2 class="font-serif text-xl text-stone-900 mb-4">
+        {agency.agencyName}
+        {agency.abbreviation && <span class="text-stone-400 font-sans text-base ml-2">({agency.abbreviation})</span>}
+      </h2>
+
+      {agency.isRequired ? (
+        <div class="space-y-6">
+          <!-- Summary Card -->
+          <div class="border border-stone-200 rounded-lg overflow-hidden">
+            <table class="w-full text-sm">
+              <tbody>
+                <tr class="border-b border-stone-100">
+                  <td class="px-4 py-3 text-stone-500 font-medium w-44">Prequalification</td>
+                  <td class="px-4 py-3 text-green-700 font-medium">Required</td>
+                </tr>
+                {agency.thresholdDescription && (
+                  <tr class="border-b border-stone-100">
+                    <td class="px-4 py-3 text-stone-500 font-medium">Threshold</td>
+                    <td class="px-4 py-3 text-stone-900">{agency.thresholdDescription}</td>
+                  </tr>
+                )}
+                {agency.capacityFormula && (
+                  <tr class="border-b border-stone-100">
+                    <td class="px-4 py-3 text-stone-500 font-medium">Capacity Formula</td>
+                    <td class="px-4 py-3 text-stone-700">{agency.capacityFormula}</td>
+                  </tr>
+                )}
+                <tr class="border-b border-stone-100">
+                  <td class="px-4 py-3 text-stone-500 font-medium">Bonding</td>
+                  <td class="px-4 py-3 text-stone-700">{agency.bondingDescription}</td>
+                </tr>
+                {agency.renewalFrequency && (
+                  <tr class="border-b border-stone-100">
+                    <td class="px-4 py-3 text-stone-500 font-medium">Renewal</td>
+                    <td class="px-4 py-3 text-stone-900">{agency.renewalFrequency}</td>
+                  </tr>
+                )}
+                {agency.processingTime && (
+                  <tr class="border-b border-stone-100">
+                    <td class="px-4 py-3 text-stone-500 font-medium">Processing Time</td>
+                    <td class="px-4 py-3 text-stone-700">{agency.processingTime}</td>
+                  </tr>
+                )}
+                {agency.applicationUrl && (
+                  <tr class="border-b border-stone-100">
+                    <td class="px-4 py-3 text-stone-500 font-medium">Application</td>
+                    <td class="px-4 py-3">
+                      <a href={agency.applicationUrl} class="text-stone-900 underline hover:text-stone-600" target="_blank" rel="noopener">
+                        Application portal
+                      </a>
+                    </td>
+                  </tr>
+                )}
+                {agency.programTypes?.length > 0 && (
+                  <tr>
+                    <td class="px-4 py-3 text-stone-500 font-medium">Program Types</td>
+                    <td class="px-4 py-3 text-stone-700">{agency.programTypes.join(', ')}</td>
+                  </tr>
+                )}
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Required Documents -->
+          {agency.requiredDocuments?.length > 0 && (
+            <div>
+              <h3 class="text-sm font-medium text-stone-900 mb-2">Required Documents</h3>
+              <ul class="list-disc list-inside text-sm text-stone-700 space-y-1">
+                {agency.requiredDocuments.map((doc: string) => <li>{doc}</li>)}
+              </ul>
+            </div>
+          )}
+
+          <!-- Work Categories -->
+          {agency.workCategories?.length > 0 && (
+            <div>
+              <h3 class="text-sm font-medium text-stone-900 mb-2">Work Categories</h3>
+              <div class="flex flex-wrap gap-2">
+                {agency.workCategories.map((cat: string) => (
+                  <span class="px-2 py-1 bg-stone-100 text-stone-700 text-xs rounded">{cat}</span>
+                ))}
+              </div>
+            </div>
+          )}
+
+          <!-- Notes -->
+          {agency.notes && (
+            <div class="text-sm text-stone-700 leading-relaxed bg-stone-50 border border-stone-200 rounded-lg p-4">
+              {agency.notes}
+            </div>
+          )}
+        </div>
+      ) : (
+        <div class="bg-stone-50 border border-stone-200 rounded-lg p-6">
+          <p class="text-stone-700 text-sm leading-relaxed">
+            {agency.notes || `${stateName} does not have a formal DOT prequalification program. Contractors typically qualify through bonding capacity.`}
+          </p>
+          {agency.bondingDescription && (
+            <p class="text-stone-500 text-sm mt-2">
+              <span class="font-medium">Bonding:</span> {agency.bondingDescription}
+            </p>
+          )}
+        </div>
+      )}
+
+      <!-- Source -->
+      {agency.sourceUrl && (
+        <div class="mt-4">
+          <a href={agency.sourceUrl} class="text-sm text-stone-600 underline hover:text-stone-900 break-all" target="_blank" rel="noopener">
+            {agency.sourceUrl}
+          </a>
+          {agency.lastChecked && (
+            <span class="text-xs text-stone-400 ml-2">Last checked: {agency.lastChecked}</span>
+          )}
+        </div>
+      )}
+    </section>
+  ))}
+</Layout>

@@ -1,0 +1,45 @@
+{
+  "state": "NJ",
+  "stateName": "New Jersey",
+  "agencies": [
+    {
+      "agencyName": "New Jersey Department of Transportation",
+      "abbreviation": "NJDOT",
+      "isRequired": true,
+      "threshold": "$0",
+      "thresholdValue": 0,
+      "thresholdDescription": "Required for all NJDOT contracts",
+      "programTypes": [
+        "Standard Prequalification",
+        "Aggregate Rating"
+      ],
+      "bondingRequired": true,
+      "bondingDescription": "Bid bond, performance and payment bonds",
+      "capacityFormula": "Maximum aggregate and single project ratings based on financial review",
+      "requiredDocuments": [
+        "CPA-audited financial statement",
+        "Classification application",
+        "Experience record",
+        "Equipment schedule",
+        "DPMC classification"
+      ],
+      "renewalFrequency": "Annual",
+      "applicationUrl": "https://www.state.nj.us/transportation/business/procurement/prequalification.shtm",
+      "contactEmail": null,
+      "processingTime": "45-60 days",
+      "workCategories": [
+        "General Construction",
+        "Highway",
+        "Bridge",
+        "Electrical",
+        "Traffic Signal",
+        "Painting"
+      ],
+      "sourceUrl": "https://www.state.nj.us/transportation/business/procurement/prequalification.shtm",
+      "notes": "NJDOT requires prequalification through the DPMC classification system. Contractors receive both an aggregate rating and single project limit.",
+      "agencyType": "dot",
+      "lastChecked": "2026-02-06"
+    }
+  ],
+  "lastChecked": "2026-02-06"
+}

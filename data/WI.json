@@ -1,0 +1,41 @@
+{
+  "state": "WI",
+  "stateName": "Wisconsin",
+  "agencies": [
+    {
+      "agencyName": "Wisconsin Department of Transportation",
+      "abbreviation": "WisDOT",
+      "isRequired": true,
+      "threshold": "$0",
+      "thresholdValue": 0,
+      "thresholdDescription": "Required for WisDOT contracts",
+      "programTypes": [
+        "Standard Prequalification"
+      ],
+      "bondingRequired": true,
+      "bondingDescription": "Bid bond, performance and payment bonds",
+      "capacityFormula": "Maximum capacity based on financial data and experience",
+      "requiredDocuments": [
+        "CPA-audited financial statement",
+        "Prequalification application",
+        "Experience record"
+      ],
+      "renewalFrequency": "Annual",
+      "applicationUrl": "https://wisconsindot.gov/Pages/doing-bus/contractors/hwy-bridge-mtc/prequalification/default.aspx",
+      "contactEmail": null,
+      "processingTime": "30 days",
+      "workCategories": [
+        "Highway",
+        "Bridge",
+        "Traffic",
+        "Electrical",
+        "Landscaping"
+      ],
+      "sourceUrl": "https://wisconsindot.gov/Pages/doing-bus/contractors/hwy-bridge-mtc/prequalification/default.aspx",
+      "notes": "WisDOT requires prequalification for prime contractors on state highway projects.",
+      "agencyType": "dot",
+      "lastChecked": "2026-02-06"
+    }
+  ],
+  "lastChecked": "2026-02-06"
+}

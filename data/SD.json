@@ -1,0 +1,31 @@
+{
+  "state": "SD",
+  "stateName": "South Dakota",
+  "agencies": [
+    {
+      "agencyName": "South Dakota Department of Transportation",
+      "abbreviation": "SDDOT",
+      "isRequired": false,
+      "threshold": null,
+      "thresholdValue": null,
+      "thresholdDescription": "Not required; bonding-based qualification",
+      "programTypes": [],
+      "bondingRequired": true,
+      "bondingDescription": "Bid bond, performance and payment bonds",
+      "capacityFormula": null,
+      "requiredDocuments": [
+        "Bid bond"
+      ],
+      "renewalFrequency": null,
+      "applicationUrl": null,
+      "contactEmail": null,
+      "processingTime": null,
+      "workCategories": [],
+      "sourceUrl": "https://dot.sd.gov/doing-business/contractors",
+      "notes": "South Dakota DOT does not require formal prequalification. Contractors qualify through bonding capacity.",
+      "agencyType": "dot",
+      "lastChecked": "2026-02-06"
+    }
+  ],
+  "lastChecked": "2026-02-06"
+}

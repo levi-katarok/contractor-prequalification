@@ -1,0 +1,41 @@
+{
+  "state": "WV",
+  "stateName": "West Virginia",
+  "agencies": [
+    {
+      "agencyName": "West Virginia Division of Highways",
+      "abbreviation": "WVDOH",
+      "isRequired": true,
+      "threshold": "$0",
+      "thresholdValue": 0,
+      "thresholdDescription": "Required for WVDOH contracts",
+      "programTypes": [
+        "Standard Prequalification"
+      ],
+      "bondingRequired": true,
+      "bondingDescription": "Performance and payment bonds",
+      "capacityFormula": "Bidding capacity based on financial statement",
+      "requiredDocuments": [
+        "CPA-audited financial statement",
+        "Prequalification application",
+        "Experience record",
+        "WV contractor license"
+      ],
+      "renewalFrequency": "Annual",
+      "applicationUrl": "https://transportation.wv.gov/highways/contractadmin/prequalification/Pages/default.aspx",
+      "contactEmail": null,
+      "processingTime": "30 days",
+      "workCategories": [
+        "Highway",
+        "Bridge",
+        "Traffic",
+        "Drainage"
+      ],
+      "sourceUrl": "https://transportation.wv.gov/highways/contractadmin/prequalification/Pages/default.aspx",
+      "notes": "WVDOH requires prequalification for prime contractors on state highway projects.",
+      "agencyType": "dot",
+      "lastChecked": "2026-02-06"
+    }
+  ],
+  "lastChecked": "2026-02-06"
+}

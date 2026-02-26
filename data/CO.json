@@ -1,0 +1,43 @@
+{
+  "state": "CO",
+  "stateName": "Colorado",
+  "agencies": [
+    {
+      "agencyName": "Colorado Department of Transportation",
+      "abbreviation": "CDOT",
+      "isRequired": true,
+      "threshold": "$0",
+      "thresholdValue": 0,
+      "thresholdDescription": "Required for all CDOT contracts",
+      "programTypes": [
+        "Standard Prequalification"
+      ],
+      "bondingRequired": true,
+      "bondingDescription": "Bid bond, performance bond, payment bond",
+      "capacityFormula": "Work capacity based on financial statement and experience multiplier",
+      "requiredDocuments": [
+        "CPA-audited financial statement",
+        "Experience questionnaire",
+        "Equipment schedule",
+        "Safety record (EMR)"
+      ],
+      "renewalFrequency": "Annual",
+      "applicationUrl": "https://www.codot.gov/business/designsupport/prequalification",
+      "contactEmail": null,
+      "processingTime": "30 days",
+      "workCategories": [
+        "Grading",
+        "Paving",
+        "Structures",
+        "Traffic",
+        "Electrical",
+        "Landscaping"
+      ],
+      "sourceUrl": "https://www.codot.gov/business/designsupport/prequalification",
+      "notes": "CDOT requires prequalification for all prime contractors bidding on state highway projects.",
+      "agencyType": "dot",
+      "lastChecked": "2026-02-06"
+    }
+  ],
+  "lastChecked": "2026-02-06"
+}

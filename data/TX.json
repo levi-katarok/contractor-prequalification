@@ -1,0 +1,44 @@
+{
+  "state": "TX",
+  "stateName": "Texas",
+  "agencies": [
+    {
+      "agencyName": "Texas Department of Transportation",
+      "abbreviation": "TxDOT",
+      "isRequired": true,
+      "threshold": "$0",
+      "thresholdValue": 0,
+      "thresholdDescription": "Required for all TxDOT contracts",
+      "programTypes": [
+        "Standard Prequalification",
+        "Confidential Questionnaire"
+      ],
+      "bondingRequired": true,
+      "bondingDescription": "Bid bond (5%), performance and payment bonds (100%)",
+      "capacityFormula": "Bidding capacity based on financial statement; working capital x experience factor",
+      "requiredDocuments": [
+        "CPA-audited financial statement",
+        "Confidential questionnaire",
+        "Experience record",
+        "Equipment schedule"
+      ],
+      "renewalFrequency": "Annual",
+      "applicationUrl": "https://www.txdot.gov/business/letting-bids/prequalification.html",
+      "contactEmail": null,
+      "processingTime": "30-45 days",
+      "workCategories": [
+        "Highway",
+        "Bridge",
+        "Traffic",
+        "Electrical",
+        "Landscape",
+        "Maintenance"
+      ],
+      "sourceUrl": "https://www.txdot.gov/business/letting-bids/prequalification.html",
+      "notes": "TxDOT requires prequalification for all prime contractors. Uses a confidential questionnaire process. Largest state DOT program by volume.",
+      "agencyType": "dot",
+      "lastChecked": "2026-02-06"
+    }
+  ],
+  "lastChecked": "2026-02-06"
+}

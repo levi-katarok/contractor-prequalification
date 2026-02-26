@@ -1,0 +1,43 @@
+{
+  "state": "GA",
+  "stateName": "Georgia",
+  "agencies": [
+    {
+      "agencyName": "Georgia Department of Transportation",
+      "abbreviation": "GDOT",
+      "isRequired": true,
+      "threshold": "$0",
+      "thresholdValue": 0,
+      "thresholdDescription": "Required for all GDOT contracts",
+      "programTypes": [
+        "Standard Prequalification"
+      ],
+      "bondingRequired": true,
+      "bondingDescription": "Performance and payment bonds",
+      "capacityFormula": "Maximum capacity based on financial condition and experience",
+      "requiredDocuments": [
+        "CPA-audited financial statement",
+        "Experience record",
+        "Equipment list",
+        "GDOT application form"
+      ],
+      "renewalFrequency": "Annual",
+      "applicationUrl": "https://www.dot.ga.gov/PartnerSmart/ContractorResources/Pages/Prequalification.aspx",
+      "contactEmail": null,
+      "processingTime": "30 days",
+      "workCategories": [
+        "Grading",
+        "Base",
+        "Paving",
+        "Structures",
+        "Traffic",
+        "Electrical"
+      ],
+      "sourceUrl": "https://www.dot.ga.gov/PartnerSmart/ContractorResources/Pages/Prequalification.aspx",
+      "notes": "GDOT requires prequalification for all prime contractors on state highway construction projects.",
+      "agencyType": "dot",
+      "lastChecked": "2026-02-06"
+    }
+  ],
+  "lastChecked": "2026-02-06"
+}

@@ -1,0 +1,44 @@
+{
+  "state": "NY",
+  "stateName": "New York",
+  "agencies": [
+    {
+      "agencyName": "New York State Department of Transportation",
+      "abbreviation": "NYSDOT",
+      "isRequired": true,
+      "threshold": "$0",
+      "thresholdValue": 0,
+      "thresholdDescription": "Required for all NYSDOT contracts",
+      "programTypes": [
+        "Standard Prequalification"
+      ],
+      "bondingRequired": true,
+      "bondingDescription": "Bid bond, performance and payment bonds",
+      "capacityFormula": "Maximum work capacity based on financial analysis and experience",
+      "requiredDocuments": [
+        "CPA-audited financial statement",
+        "Prequalification application",
+        "Experience history",
+        "Equipment schedule",
+        "Key personnel"
+      ],
+      "renewalFrequency": "Annual",
+      "applicationUrl": "https://www.dot.ny.gov/doing-business/opportunities/prequalified-list",
+      "contactEmail": null,
+      "processingTime": "30-60 days",
+      "workCategories": [
+        "Highway Construction",
+        "Bridge Construction",
+        "Bridge Painting",
+        "Electrical",
+        "Landscape",
+        "Guide Rail"
+      ],
+      "sourceUrl": "https://www.dot.ny.gov/doing-business/opportunities/prequalified-list",
+      "notes": "NYSDOT requires prequalification for all prime contractors. Work categories are specific and determine eligible projects.",
+      "agencyType": "dot",
+      "lastChecked": "2026-02-06"
+    }
+  ],
+  "lastChecked": "2026-02-06"
+}

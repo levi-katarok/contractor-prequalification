@@ -1,0 +1,43 @@
+{
+  "state": "AR",
+  "stateName": "Arkansas",
+  "agencies": [
+    {
+      "agencyName": "Arkansas Department of Transportation",
+      "abbreviation": "ArDOT",
+      "isRequired": true,
+      "threshold": "$0",
+      "thresholdValue": 0,
+      "thresholdDescription": "Required for all ArDOT contracts",
+      "programTypes": [
+        "Standard Prequalification"
+      ],
+      "bondingRequired": true,
+      "bondingDescription": "Performance and payment bonds required",
+      "capacityFormula": "Net working capital x experience factor",
+      "requiredDocuments": [
+        "CPA-audited financial statement",
+        "Experience record",
+        "Equipment list",
+        "Contractor questionnaire"
+      ],
+      "renewalFrequency": "Annual",
+      "applicationUrl": "https://www.ardot.gov/divisions/construction/prequalification/",
+      "contactEmail": null,
+      "processingTime": "30 days",
+      "workCategories": [
+        "Grading",
+        "Drainage",
+        "Base",
+        "Surface",
+        "Structures",
+        "Traffic"
+      ],
+      "sourceUrl": "https://www.ardot.gov/divisions/construction/prequalification/",
+      "notes": "ArDOT requires prequalification for all prime contractors on state highway projects.",
+      "agencyType": "dot",
+      "lastChecked": "2026-02-06"
+    }
+  ],
+  "lastChecked": "2026-02-06"
+}

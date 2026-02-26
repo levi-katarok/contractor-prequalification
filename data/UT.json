@@ -1,0 +1,40 @@
+{
+  "state": "UT",
+  "stateName": "Utah",
+  "agencies": [
+    {
+      "agencyName": "Utah Department of Transportation",
+      "abbreviation": "UDOT",
+      "isRequired": true,
+      "threshold": "$0",
+      "thresholdValue": 0,
+      "thresholdDescription": "Required for UDOT contracts",
+      "programTypes": [
+        "Standard Prequalification"
+      ],
+      "bondingRequired": true,
+      "bondingDescription": "Bid bond, performance and payment bonds",
+      "capacityFormula": "Bidding capacity based on financial review",
+      "requiredDocuments": [
+        "CPA-audited financial statement",
+        "Prequalification application",
+        "Experience record"
+      ],
+      "renewalFrequency": "Annual",
+      "applicationUrl": "https://www.udot.utah.gov/connect/business/contractors/",
+      "contactEmail": null,
+      "processingTime": "30 days",
+      "workCategories": [
+        "Highway",
+        "Bridge",
+        "Traffic",
+        "Electrical"
+      ],
+      "sourceUrl": "https://www.udot.utah.gov/connect/business/contractors/",
+      "notes": "UDOT requires prequalification for prime contractors on state highway projects.",
+      "agencyType": "dot",
+      "lastChecked": "2026-02-06"
+    }
+  ],
+  "lastChecked": "2026-02-06"
+}

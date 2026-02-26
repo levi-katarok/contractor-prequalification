@@ -1,0 +1,44 @@
+{
+  "state": "AZ",
+  "stateName": "Arizona",
+  "agencies": [
+    {
+      "agencyName": "Arizona Department of Transportation",
+      "abbreviation": "ADOT",
+      "isRequired": true,
+      "threshold": "$0",
+      "thresholdValue": 0,
+      "thresholdDescription": "Required for all ADOT highway construction contracts",
+      "programTypes": [
+        "Standard Prequalification"
+      ],
+      "bondingRequired": true,
+      "bondingDescription": "Bid bond, performance bond, and payment bond",
+      "capacityFormula": "Work capacity = (current assets - current liabilities) x multiplier based on experience",
+      "requiredDocuments": [
+        "CPA-audited financial statement",
+        "Experience questionnaire",
+        "Equipment schedule",
+        "Organizational information"
+      ],
+      "renewalFrequency": "Annual",
+      "applicationUrl": "https://azdot.gov/business/contracts-and-specifications/prequalification",
+      "contactEmail": "prequalification@azdot.gov",
+      "processingTime": "30 days",
+      "workCategories": [
+        "Earthwork",
+        "Structures",
+        "Paving",
+        "Traffic",
+        "Electrical",
+        "Landscape",
+        "Fencing"
+      ],
+      "sourceUrl": "https://azdot.gov/business/contracts-and-specifications/prequalification",
+      "notes": "ADOT requires all prime contractors to be prequalified before bidding. Subcontractors over a certain value may also need prequalification.",
+      "agencyType": "dot",
+      "lastChecked": "2026-02-06"
+    }
+  ],
+  "lastChecked": "2026-02-06"
+}

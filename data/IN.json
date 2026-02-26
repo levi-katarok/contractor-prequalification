@@ -1,0 +1,40 @@
+{
+  "state": "IN",
+  "stateName": "Indiana",
+  "agencies": [
+    {
+      "agencyName": "Indiana Department of Transportation",
+      "abbreviation": "INDOT",
+      "isRequired": true,
+      "threshold": "$0",
+      "thresholdValue": 0,
+      "thresholdDescription": "Required for all INDOT contracts",
+      "programTypes": [
+        "Standard Prequalification"
+      ],
+      "bondingRequired": true,
+      "bondingDescription": "Performance and payment bonds",
+      "capacityFormula": "Work capacity rating based on financial condition",
+      "requiredDocuments": [
+        "CPA-audited financial statement",
+        "Experience record",
+        "Equipment schedule"
+      ],
+      "renewalFrequency": "Annual",
+      "applicationUrl": "https://www.in.gov/indot/doing-business-with-indot/prequalification/",
+      "contactEmail": null,
+      "processingTime": "30 days",
+      "workCategories": [
+        "Highway",
+        "Bridge",
+        "Traffic",
+        "Maintenance"
+      ],
+      "sourceUrl": "https://www.in.gov/indot/doing-business-with-indot/prequalification/",
+      "notes": "INDOT requires prequalification for all prime bidders on state highway contracts.",
+      "agencyType": "dot",
+      "lastChecked": "2026-02-06"
+    }
+  ],
+  "lastChecked": "2026-02-06"
+}

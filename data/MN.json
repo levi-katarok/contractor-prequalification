@@ -1,0 +1,42 @@
+{
+  "state": "MN",
+  "stateName": "Minnesota",
+  "agencies": [
+    {
+      "agencyName": "Minnesota Department of Transportation",
+      "abbreviation": "MnDOT",
+      "isRequired": true,
+      "threshold": "$0",
+      "thresholdValue": 0,
+      "thresholdDescription": "Required for MnDOT contracts",
+      "programTypes": [
+        "Standard Prequalification"
+      ],
+      "bondingRequired": true,
+      "bondingDescription": "Bid bond, performance and payment bonds",
+      "capacityFormula": "Work capacity based on current ratio and experience",
+      "requiredDocuments": [
+        "CPA-audited financial statement",
+        "Prequalification questionnaire",
+        "Equipment schedule"
+      ],
+      "renewalFrequency": "Annual",
+      "applicationUrl": "https://www.dot.state.mn.us/const/tools/prequalification.html",
+      "contactEmail": null,
+      "processingTime": "30 days",
+      "workCategories": [
+        "Grading",
+        "Bituminous",
+        "Concrete",
+        "Structures",
+        "Traffic",
+        "Electrical"
+      ],
+      "sourceUrl": "https://www.dot.state.mn.us/const/tools/prequalification.html",
+      "notes": "MnDOT requires prequalification for prime contractors on state highway projects.",
+      "agencyType": "dot",
+      "lastChecked": "2026-02-06"
+    }
+  ],
+  "lastChecked": "2026-02-06"
+}
