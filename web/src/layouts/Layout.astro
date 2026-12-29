@@ -38,6 +38,16 @@ const schema = home ? {
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    {home && <meta name="msvalidate.01" content="4ECBC283C9FA90615E5231477E5A03E0" />}
+    {home && <meta name="google-site-verification" content="RIHXcyZpdPwm4fHCZU9hGhOetEXFad6aGcKQ727wH1Y" />}
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-C4WBJVGYC5"></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-C4WBJVGYC5');
+    </script>
+
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
