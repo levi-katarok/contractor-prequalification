@@ -1,4 +1,5 @@
 ---
+import BidTools from '../components/BidTools.astro';
 import Layout from '../layouts/Layout.astro';
 ---
 
@@ -29,19 +30,8 @@ import Layout from '../layouts/Layout.astro';
 
       <h2 class="font-serif text-xl text-stone-900 mt-8 mb-4">Coverage</h2>
       <p class="text-stone-700 leading-relaxed mb-6">
-        <strong>Phase 1</strong> covers state Departments of Transportation (DOTs) only.
-        These are the most consistent prequalification programs across states. Future
-        phases may add transit agencies, building authorities, and school construction
-        authorities.
+        We cover transportation agencies in all 50 states and Washington, DC. Each guide links to official bidding instructions, specifications or law. Where we could only confirm bid procedures, the guide directs you to check the solicitation for prequalification.
       </p>
-
-      <h2 class="font-serif text-xl text-stone-900 mt-8 mb-4">Data sources</h2>
-      <p class="text-stone-700 leading-relaxed mb-6">
-        Data is compiled from state DOT websites, contractor resources pages, and
-        prequalification application portals. Each state page includes source URLs
-        for verification. Data is manually curated and periodically verified.
-      </p>
-
       <h2 class="font-serif text-xl text-stone-900 mt-8 mb-4">Disclaimer</h2>
       <p class="text-stone-600 text-sm leading-relaxed">
         This is an unofficial resource. Always verify requirements directly with
@@ -51,4 +41,5 @@ import Layout from '../layouts/Layout.astro';
       </p>
     </div>
   </article>
+  <BidTools />
 </Layout>

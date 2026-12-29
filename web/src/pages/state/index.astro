@@ -1,4 +1,5 @@
 ---
+import BidTools from '../../components/BidTools.astro';
 import Layout from '../../layouts/Layout.astro';
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
@@ -28,4 +29,5 @@ const description = 'Find the transportation agency listed for each state and Wa
       ))}
     </tbody>
   </table>
+  <BidTools />
 </Layout>

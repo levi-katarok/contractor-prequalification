@@ -5,39 +5,12 @@
     {
       "agencyName": "Pennsylvania Department of Transportation",
       "abbreviation": "PennDOT",
-      "isRequired": true,
-      "threshold": "$0",
-      "thresholdValue": 0,
-      "thresholdDescription": "Required for all PennDOT contracts",
-      "programTypes": [
-        "Standard Prequalification"
-      ],
-      "bondingRequired": true,
-      "bondingDescription": "Bid bond, performance and payment bonds",
-      "capacityFormula": "Maximum capacity rating based on financial statement and experience",
-      "requiredDocuments": [
-        "CPA-audited financial statement",
-        "Prequalification application",
-        "Experience history",
-        "Equipment schedule"
-      ],
-      "renewalFrequency": "Annual",
-      "applicationUrl": "https://www.penndot.pa.gov/ProjectAndPrograms/Construction/Pages/Prequalification.aspx",
-      "contactEmail": null,
-      "processingTime": "30-45 days",
-      "workCategories": [
-        "Highway",
-        "Bridge",
-        "Traffic Signal",
-        "Electrical",
-        "Painting",
-        "Guide Rail"
-      ],
-      "sourceUrl": "https://www.penndot.pa.gov/ProjectAndPrograms/Construction/Pages/Prequalification.aspx",
-      "notes": "PennDOT requires prequalification for all prime contractors. Work types determine eligible contract categories.",
       "agencyType": "dot",
-      "lastChecked": "2026-02-06"
+      "qualificationStage": "prequal",
+      "notes": "PennDOT generally requires state highway contractors to qualify before the bid opening date unless the proposal says otherwise. Get the application forms through ECMS.",
+      "sourceUrl": "https://www.pa.gov/content/dam/copapwp-pagov/en/penndot/documents/public/pubsforms/publications/pub_408/408_2026/408_2026_1/408_2026_1.pdf",
+      "lastChecked": "2026-12-29"
     }
   ],
-  "lastChecked": "2026-02-06"
+  "lastChecked": "2026-12-29"
 }

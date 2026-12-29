@@ -5,38 +5,12 @@
     {
       "agencyName": "Oregon Department of Transportation",
       "abbreviation": "ODOT",
-      "isRequired": true,
-      "threshold": "$100,000",
-      "thresholdValue": 100000,
-      "thresholdDescription": "Required for ODOT contracts over $100,000",
-      "programTypes": [
-        "Standard Prequalification"
-      ],
-      "bondingRequired": true,
-      "bondingDescription": "Bid bond, performance and payment bonds",
-      "capacityFormula": "Maximum bidding capacity based on financial review",
-      "requiredDocuments": [
-        "CPA-audited financial statement",
-        "Prequalification application",
-        "Experience record",
-        "CCB license"
-      ],
-      "renewalFrequency": "Annual",
-      "applicationUrl": "https://www.oregon.gov/odot/Business/Pages/Prequalification.aspx",
-      "contactEmail": null,
-      "processingTime": "30 days",
-      "workCategories": [
-        "Highway",
-        "Bridge",
-        "Traffic",
-        "Electrical",
-        "Landscape"
-      ],
-      "sourceUrl": "https://www.oregon.gov/odot/Business/Pages/Prequalification.aspx",
-      "notes": "Oregon DOT requires prequalification for prime contractors on projects over $100,000. Oregon also requires a CCB license.",
       "agencyType": "dot",
-      "lastChecked": "2026-02-06"
+      "qualificationStage": "prequal",
+      "notes": "Apply for the work classes in the ODOT solicitation. Check how many references each class needs and whether the project calls for special qualification.",
+      "sourceUrl": "https://www.oregon.gov/odot/business/procurement/pages/bid_award.aspx",
+      "lastChecked": "2026-12-29"
     }
   ],
-  "lastChecked": "2026-02-06"
+  "lastChecked": "2026-12-29"
 }

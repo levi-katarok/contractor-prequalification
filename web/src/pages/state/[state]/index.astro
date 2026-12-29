@@ -1,4 +1,5 @@
 ---
+import BidTools from '../../../components/BidTools.astro';
 import Layout from '../../../layouts/Layout.astro';
 import { promises as fs } from 'fs';
 import path from 'path';
@@ -18,10 +19,14 @@ const file = path.join(process.cwd(), '..', 'data', `${stateUpper}.json`);
 const stateData = JSON.parse(await fs.readFile(file, 'utf8'));
 const stateName = stateData.stateName;
 const agencies = stateData.agencies || [];
-const hasPrequal = agencies.some((a: any) => a.isRequired);
+const stages = {
+  prequal: 'Prequalification guidance',
+  award: 'Review before award',
+  check: 'Check the solicitation'
+};
 ---
 
-<Layout title={`${stateName} DOT contractor prequalification`} description={`Check ${stateName} contractor prequalification information for transportation bids. Find agency contacts, application details and document requirements.`}>
+<Layout title={`${stateName} DOT contractor prequalification`} description={`Check ${stateName} contractor prequalification information for transportation bids. Find bidding instructions and the official agency source.`}>
   <!-- Breadcrumb -->
   <nav class="text-sm text-stone-500 mb-8">
     <a href="/" class="hover:text-stone-900 underline">Home</a>
@@ -32,142 +37,24 @@ const hasPrequal = agencies.some((a: any) => a.isRequired);
   </nav>
 
   <!-- Header -->
-  <header class="mb-12">
+  <header class="mb-6">
     <h1 class="font-serif text-4xl text-stone-900 mb-2">
       {stateName} DOT contractor prequalification
     </h1>
-    <div class="flex flex-wrap items-center gap-4 mt-3">
-      <span class={`inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-sm font-medium ${hasPrequal ? 'bg-green-100 text-green-800' : 'bg-stone-100 text-stone-600'}`}>
-        <span class={`w-2 h-2 rounded-full ${hasPrequal ? 'bg-green-600' : 'bg-stone-400'}`}></span>
-        {hasPrequal ? 'Has prequalification program' : 'No formal prequalification'}
-      </span>
-      <span class="text-sm text-stone-500">
-        {agencies.length} {agencies.length === 1 ? 'agency' : 'agencies'}
-      </span>
-    </div>
   </header>
-
-  <!-- Agencies -->
-  {agencies.map((agency: any) => (
-    <section class="mb-10">
-      <h2 class="font-serif text-xl text-stone-900 mb-4">
-        {agency.agencyName}
-        {agency.abbreviation && <span class="text-stone-400 font-sans text-base ml-2">({agency.abbreviation})</span>}
-      </h2>
-
-      {agency.isRequired ? (
-        <div class="space-y-6">
-          <!-- Summary Card -->
-          <div class="border border-stone-200 rounded-lg overflow-hidden">
-            <table class="w-full text-sm">
-              <tbody>
-                <tr class="border-b border-stone-100">
-                  <td class="px-4 py-3 text-stone-500 font-medium w-44">Prequalification</td>
-                  <td class="px-4 py-3 text-green-700 font-medium">Required</td>
-                </tr>
-                {agency.thresholdDescription && (
-                  <tr class="border-b border-stone-100">
-                    <td class="px-4 py-3 text-stone-500 font-medium">Threshold</td>
-                    <td class="px-4 py-3 text-stone-900">{agency.thresholdDescription}</td>
-                  </tr>
-                )}
-                {agency.capacityFormula && (
-                  <tr class="border-b border-stone-100">
-                    <td class="px-4 py-3 text-stone-500 font-medium">Capacity Formula</td>
-                    <td class="px-4 py-3 text-stone-700">{agency.capacityFormula}</td>
-                  </tr>
-                )}
-                <tr class="border-b border-stone-100">
-                  <td class="px-4 py-3 text-stone-500 font-medium">Bonding</td>
-                  <td class="px-4 py-3 text-stone-700">{agency.bondingDescription}</td>
-                </tr>
-                {agency.renewalFrequency && (
-                  <tr class="border-b border-stone-100">
-                    <td class="px-4 py-3 text-stone-500 font-medium">Renewal</td>
-                    <td class="px-4 py-3 text-stone-900">{agency.renewalFrequency}</td>
-                  </tr>
-                )}
-                {agency.processingTime && (
-                  <tr class="border-b border-stone-100">
-                    <td class="px-4 py-3 text-stone-500 font-medium">Processing Time</td>
-                    <td class="px-4 py-3 text-stone-700">{agency.processingTime}</td>
-                  </tr>
-                )}
-                {agency.applicationUrl && (
-                  <tr class="border-b border-stone-100">
-                    <td class="px-4 py-3 text-stone-500 font-medium">Application</td>
-                    <td class="px-4 py-3">
-                      <a href={agency.applicationUrl} class="text-stone-900 underline hover:text-stone-600" target="_blank" rel="noopener">
-                        Application portal
-                      </a>
-                    </td>
-                  </tr>
-                )}
-                {agency.programTypes?.length > 0 && (
-                  <tr>
-                    <td class="px-4 py-3 text-stone-500 font-medium">Program Types</td>
-                    <td class="px-4 py-3 text-stone-700">{agency.programTypes.join(', ')}</td>
-                  </tr>
-                )}
-              </tbody>
-            </table>
-          </div>
-
-          <!-- Required Documents -->
-          {agency.requiredDocuments?.length > 0 && (
-            <div>
-              <h3 class="text-sm font-medium text-stone-900 mb-2">Required Documents</h3>
-              <ul class="list-disc list-inside text-sm text-stone-700 space-y-1">
-                {agency.requiredDocuments.map((doc: string) => <li>{doc}</li>)}
-              </ul>
-            </div>
-          )}
-
-          <!-- Work Categories -->
-          {agency.workCategories?.length > 0 && (
-            <div>
-              <h3 class="text-sm font-medium text-stone-900 mb-2">Work Categories</h3>
-              <div class="flex flex-wrap gap-2">
-                {agency.workCategories.map((cat: string) => (
-                  <span class="px-2 py-1 bg-stone-100 text-stone-700 text-xs rounded">{cat}</span>
-                ))}
-              </div>
-            </div>
-          )}
-
-          <!-- Notes -->
-          {agency.notes && (
-            <div class="text-sm text-stone-700 leading-relaxed bg-stone-50 border border-stone-200 rounded-lg p-4">
-              {agency.notes}
-            </div>
-          )}
-        </div>
-      ) : (
-        <div class="bg-stone-50 border border-stone-200 rounded-lg p-6">
-          <p class="text-stone-700 text-sm leading-relaxed">
-            {agency.notes || `${stateName} does not have a formal DOT prequalification program. Contractors typically qualify through bonding capacity.`}
-          </p>
-          {agency.bondingDescription && (
-            <p class="text-stone-500 text-sm mt-2">
-              <span class="font-medium">Bonding:</span> {agency.bondingDescription}
-            </p>
-          )}
-        </div>
-      )}
-
-      <!-- Source -->
-      {agency.sourceUrl && (
-        <div class="mt-4">
-          <a href={agency.sourceUrl} class="text-sm text-stone-600 underline hover:text-stone-900 break-all" target="_blank" rel="noopener">
-            {agency.sourceUrl}
-          </a>
-          {agency.lastChecked && (
-            <span class="text-xs text-stone-400 ml-2">Last checked: {agency.lastChecked}</span>
-          )}
-        </div>
-      )}
+  {agencies.map((agency: { agencyName: string, abbreviation: string, qualificationStage: keyof typeof stages, notes: string, sourceUrl: string, lastChecked: string }) => (
+    <section class="mb-8">
+      <h2 class="font-serif text-xl mb-3">{agency.agencyName} ({agency.abbreviation})</h2>
+      <div class="rounded-lg border border-stone-200 p-5">
+        <p class="font-semibold text-emerald-800">{stages[agency.qualificationStage]}</p>
+        <p class="my-3 leading-relaxed">{agency.notes}</p>
+        <a class="underline underline-offset-4" href={agency.sourceUrl}>Read the official {agency.abbreviation} requirements</a>
+        <p class="mt-2 text-xs text-stone-600">Source reviewed {agency.lastChecked}</p>
+      </div>
     </section>
   ))}
+  <p class="text-sm text-stone-600">Before you bid, check the latest project notice and addenda for work classes, bonds, application deadlines and exceptions.</p>
+  <BidTools />
   <aside class="mt-12 border-t border-stone-200 pt-6">
     <h2 class="font-serif text-xl mb-3">More resources for {stateName} bids</h2>
     <ul class="space-y-2 text-sm underline underline-offset-4">

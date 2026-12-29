@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-02-06T16:25:43.727Z",
+  "lastUpdated": "2026-12-29T00:00:00.000Z",
   "description": "State contractor prequalification requirements for public agency construction (Phase 1: DOTs)",
   "phase": 1,
   "coverage": "State DOTs only",
@@ -8,307 +8,358 @@
       "name": "Alabama",
       "file": "AL.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     },
     "AK": {
       "name": "Alaska",
       "file": "AK.json",
       "agencyCount": 1,
-      "hasPrequalification": false
+      "hasPrequalification": false,
+      "qualificationStage": "check"
     },
     "AZ": {
       "name": "Arizona",
       "file": "AZ.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     },
     "AR": {
       "name": "Arkansas",
       "file": "AR.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     },
     "CA": {
       "name": "California",
       "file": "CA.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": false,
+      "qualificationStage": "check"
     },
     "CO": {
       "name": "Colorado",
       "file": "CO.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     },
     "CT": {
       "name": "Connecticut",
       "file": "CT.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     },
     "DE": {
       "name": "Delaware",
       "file": "DE.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     },
     "DC": {
       "name": "District of Columbia",
       "file": "DC.json",
       "agencyCount": 1,
-      "hasPrequalification": false
+      "hasPrequalification": false,
+      "qualificationStage": "check"
     },
     "FL": {
       "name": "Florida",
       "file": "FL.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     },
     "GA": {
       "name": "Georgia",
       "file": "GA.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     },
     "HI": {
       "name": "Hawaii",
       "file": "HI.json",
       "agencyCount": 1,
-      "hasPrequalification": false
+      "hasPrequalification": false,
+      "qualificationStage": "check"
     },
     "ID": {
       "name": "Idaho",
       "file": "ID.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": false,
+      "qualificationStage": "check"
     },
     "IL": {
       "name": "Illinois",
       "file": "IL.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     },
     "IN": {
       "name": "Indiana",
       "file": "IN.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     },
     "IA": {
       "name": "Iowa",
       "file": "IA.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     },
     "KS": {
       "name": "Kansas",
       "file": "KS.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     },
     "KY": {
       "name": "Kentucky",
       "file": "KY.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     },
     "LA": {
       "name": "Louisiana",
       "file": "LA.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": false,
+      "qualificationStage": "check"
     },
     "ME": {
       "name": "Maine",
       "file": "ME.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": false,
+      "qualificationStage": "award"
     },
     "MD": {
       "name": "Maryland",
       "file": "MD.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": false,
+      "qualificationStage": "check"
     },
     "MA": {
       "name": "Massachusetts",
       "file": "MA.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     },
     "MI": {
       "name": "Michigan",
       "file": "MI.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     },
     "MN": {
       "name": "Minnesota",
       "file": "MN.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": false,
+      "qualificationStage": "check"
     },
     "MS": {
       "name": "Mississippi",
       "file": "MS.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": false,
+      "qualificationStage": "check"
     },
     "MO": {
       "name": "Missouri",
       "file": "MO.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     },
     "MT": {
       "name": "Montana",
       "file": "MT.json",
       "agencyCount": 1,
-      "hasPrequalification": false
+      "hasPrequalification": false,
+      "qualificationStage": "check"
     },
     "NE": {
       "name": "Nebraska",
       "file": "NE.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     },
     "NV": {
       "name": "Nevada",
       "file": "NV.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     },
     "NH": {
       "name": "New Hampshire",
       "file": "NH.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     },
     "NJ": {
       "name": "New Jersey",
       "file": "NJ.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     },
     "NM": {
       "name": "New Mexico",
       "file": "NM.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     },
     "NY": {
       "name": "New York",
       "file": "NY.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": false,
+      "qualificationStage": "award"
     },
     "NC": {
       "name": "North Carolina",
       "file": "NC.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     },
     "ND": {
       "name": "North Dakota",
       "file": "ND.json",
       "agencyCount": 1,
-      "hasPrequalification": false
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     },
     "OH": {
       "name": "Ohio",
       "file": "OH.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     },
     "OK": {
       "name": "Oklahoma",
       "file": "OK.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     },
     "OR": {
       "name": "Oregon",
       "file": "OR.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     },
     "PA": {
       "name": "Pennsylvania",
       "file": "PA.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     },
     "RI": {
       "name": "Rhode Island",
       "file": "RI.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": false,
+      "qualificationStage": "check"
     },
     "SC": {
       "name": "South Carolina",
       "file": "SC.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     },
     "SD": {
       "name": "South Dakota",
       "file": "SD.json",
       "agencyCount": 1,
-      "hasPrequalification": false
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     },
     "TN": {
       "name": "Tennessee",
       "file": "TN.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     },
     "TX": {
       "name": "Texas",
       "file": "TX.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     },
     "UT": {
       "name": "Utah",
       "file": "UT.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     },
     "VT": {
       "name": "Vermont",
       "file": "VT.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     },
     "VA": {
       "name": "Virginia",
       "file": "VA.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     },
     "WA": {
       "name": "Washington",
       "file": "WA.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     },
     "WV": {
       "name": "West Virginia",
       "file": "WV.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     },
     "WI": {
       "name": "Wisconsin",
       "file": "WI.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     },
     "WY": {
       "name": "Wyoming",
       "file": "WY.json",
       "agencyCount": 1,
-      "hasPrequalification": true
+      "hasPrequalification": true,
+      "qualificationStage": "prequal"
     }
   }
 }

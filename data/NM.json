@@ -5,37 +5,12 @@
     {
       "agencyName": "New Mexico Department of Transportation",
       "abbreviation": "NMDOT",
-      "isRequired": true,
-      "threshold": "$0",
-      "thresholdValue": 0,
-      "thresholdDescription": "Required for NMDOT contracts",
-      "programTypes": [
-        "Standard Prequalification"
-      ],
-      "bondingRequired": true,
-      "bondingDescription": "Bid bond, performance and payment bonds",
-      "capacityFormula": "Bidding capacity based on financial statement",
-      "requiredDocuments": [
-        "CPA-audited financial statement",
-        "Prequalification application",
-        "Experience record",
-        "NM contractor license"
-      ],
-      "renewalFrequency": "Annual",
-      "applicationUrl": "https://www.dot.nm.gov/business-opportunities/contractor-prequalification/",
-      "contactEmail": null,
-      "processingTime": "30 days",
-      "workCategories": [
-        "Highway",
-        "Bridge",
-        "Traffic",
-        "Drainage"
-      ],
-      "sourceUrl": "https://www.dot.nm.gov/business-opportunities/contractor-prequalification/",
-      "notes": "NMDOT requires prequalification for prime contractors. New Mexico also requires a state contractor license.",
       "agencyType": "dot",
-      "lastChecked": "2026-02-06"
+      "qualificationStage": "prequal",
+      "notes": "NMDOT requires prime contractors to qualify before submitting a bid. Follow the application instructions under rule 18.27.5 NMAC.",
+      "sourceUrl": "https://www.dot.nm.gov/highway-operations-program/operations-support-division-director/construction-civil-rights-bureau/prequalification-requirements/",
+      "lastChecked": "2026-12-29"
     }
   ],
-  "lastChecked": "2026-02-06"
+  "lastChecked": "2026-12-29"
 }

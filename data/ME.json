@@ -5,36 +5,12 @@
     {
       "agencyName": "Maine Department of Transportation",
       "abbreviation": "MaineDOT",
-      "isRequired": true,
-      "threshold": "$0",
-      "thresholdValue": 0,
-      "thresholdDescription": "Required for MaineDOT highway contracts",
-      "programTypes": [
-        "Standard Prequalification"
-      ],
-      "bondingRequired": true,
-      "bondingDescription": "Performance and payment bonds",
-      "capacityFormula": "Based on financial statement review and experience",
-      "requiredDocuments": [
-        "CPA-audited financial statement",
-        "Experience record",
-        "Equipment list"
-      ],
-      "renewalFrequency": "Annual",
-      "applicationUrl": "https://www.maine.gov/mdot/contractors/prequalification/",
-      "contactEmail": null,
-      "processingTime": "30 days",
-      "workCategories": [
-        "Highway",
-        "Bridge",
-        "Traffic",
-        "Maintenance"
-      ],
-      "sourceUrl": "https://www.maine.gov/mdot/contractors/prequalification/",
-      "notes": "MaineDOT requires prequalification for prime contractors on state highway projects.",
       "agencyType": "dot",
-      "lastChecked": "2026-02-06"
+      "qualificationStage": "award",
+      "notes": "MaineDOT lists each project’s qualifications in the Notice to Contractors. You may submit a bid before qualifying, but must pass the review to receive the award.",
+      "sourceUrl": "https://www.maine.gov/dot/doing-business/contractor-prequalification",
+      "lastChecked": "2026-12-29"
     }
   ],
-  "lastChecked": "2026-02-06"
+  "lastChecked": "2026-12-29"
 }

@@ -5,38 +5,12 @@
     {
       "agencyName": "Illinois Department of Transportation",
       "abbreviation": "IDOT",
-      "isRequired": true,
-      "threshold": "$0",
-      "thresholdValue": 0,
-      "thresholdDescription": "Required for all IDOT contracts",
-      "programTypes": [
-        "Standard Prequalification"
-      ],
-      "bondingRequired": true,
-      "bondingDescription": "Bid bond, performance and payment bonds",
-      "capacityFormula": "Financial rating based on working capital and experience factor",
-      "requiredDocuments": [
-        "CPA-audited financial statement",
-        "Experience and equipment questionnaire",
-        "Key personnel data"
-      ],
-      "renewalFrequency": "Annual",
-      "applicationUrl": "https://idot.illinois.gov/doing-business/procurements/construction-services/prequalification/",
-      "contactEmail": null,
-      "processingTime": "30 days",
-      "workCategories": [
-        "Earthwork",
-        "Paving",
-        "Structures",
-        "Traffic",
-        "Electrical",
-        "Drainage"
-      ],
-      "sourceUrl": "https://idot.illinois.gov/doing-business/procurements/construction-services/prequalification/",
-      "notes": "IDOT requires all prime contractors to be prequalified. Work categories determine eligible contract types.",
       "agencyType": "dot",
-      "lastChecked": "2026-02-06"
+      "qualificationStage": "prequal",
+      "notes": "Prime bidders must prequalify for IDOT construction work. The department also handles qualification for local agency and Department of Natural Resources construction bids.",
+      "sourceUrl": "https://idot.illinois.gov/procurement/prequalification-and-registration/contractors/prequalification.html",
+      "lastChecked": "2026-12-29"
     }
   ],
-  "lastChecked": "2026-02-06"
+  "lastChecked": "2026-12-29"
 }

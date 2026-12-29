@@ -23,6 +23,11 @@ assert.deepEqual(JSON.parse(dist('search-index.json')).map(entry => entry.url).s
 const review = [];
 for (const code of states) {
   const record = JSON.parse(read('data/' + code + '.json'));
+  const info = index.states[code];
+  assert.equal(info.name, record.stateName, code);
+  assert.equal(info.qualificationStage, record.agencies[0].qualificationStage, code);
+  assert.equal(info.hasPrequalification, info.qualificationStage === 'prequal', code);
+  assert.ok(record.agencies[0].notes && record.agencies[0].sourceUrl.startsWith('https://'), code);
   const date = record.lastVerified || record.lastChecked;
   const age = (Date.now() - Date.parse(date)) / 86400000;
   assert.ok(Number.isFinite(age) && age >= 0, 'Invalid review date for ' + code);
@@ -41,6 +46,17 @@ for (const state of paths) assert.ok(directory.includes(state), 'Missing agency 
 for (const path of pages) {
   const html = dist(path.slice(1) + 'index.html');
   const url = origin + path;
+  const tag = paths.includes(path) ? 'state:' + path.split('/')[2] : 'digest';
+  assert.equal((html.match(/<form[^>]*data-wage-alert\b/g) || []).length, 1, url);
+  assert.ok(html.includes('data-tag="' + tag + '"'), url);
+  assert.ok(html.includes('https://davis-bacon-wage-subscribe.levi-7ff.workers.dev'), url);
+  assert.ok(html.includes('https://davisbaconwages.com/toolkit/?utm_source=' + new URL(origin).hostname), url);
+  if (paths.includes(path)) {
+    const record = JSON.parse(read('data/' + tag.slice(-2).toUpperCase() + '.json'));
+    const source = record.agencyUrl || record.agencies[0].sourceUrl;
+    assert.ok(source && html.includes(source.replaceAll('&', '&amp;')), url);
+    assert.ok(html.includes(record.lastVerified || record.lastChecked), url);
+  }
   assert.equal((html.match(/rel="canonical"/g) || []).length, 1, url);
   assert.ok(html.includes('rel="canonical" href="' + url + '"'), url);
   assert.ok(html.includes('property="og:url" content="' + url + '"'), url);

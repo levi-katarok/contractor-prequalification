@@ -5,37 +5,12 @@
     {
       "agencyName": "Kentucky Transportation Cabinet",
       "abbreviation": "KYTC",
-      "isRequired": true,
-      "threshold": "$0",
-      "thresholdValue": 0,
-      "thresholdDescription": "Required for all KYTC contracts",
-      "programTypes": [
-        "Standard Prequalification"
-      ],
-      "bondingRequired": true,
-      "bondingDescription": "Bid bond, performance and payment bonds",
-      "capacityFormula": "Bidding capacity based on financial statement and experience",
-      "requiredDocuments": [
-        "CPA-audited financial statement",
-        "Experience record",
-        "Equipment schedule"
-      ],
-      "renewalFrequency": "Annual",
-      "applicationUrl": "https://transportation.ky.gov/Construction/Pages/Prequalification.aspx",
-      "contactEmail": null,
-      "processingTime": "30-45 days",
-      "workCategories": [
-        "Highway",
-        "Bridge",
-        "Traffic",
-        "Drainage",
-        "Electrical"
-      ],
-      "sourceUrl": "https://transportation.ky.gov/Construction/Pages/Prequalification.aspx",
-      "notes": "KYTC requires prequalification for all prime contractors on state-funded highway projects.",
       "agencyType": "dot",
-      "lastChecked": "2026-02-06"
+      "qualificationStage": "prequal",
+      "notes": "Kentucky requires an eligibility certificate for covered highway construction and maintenance work. Check the certificate for the classes of work your firm can bid or subcontract.",
+      "sourceUrl": "https://transportation.ky.gov/Construction-Procurement/Documents/Rules%20and%20Regulation%20for%20Prequalifications%20of%20Contractors.pdf",
+      "lastChecked": "2026-12-29"
     }
   ],
-  "lastChecked": "2026-02-06"
+  "lastChecked": "2026-12-29"
 }

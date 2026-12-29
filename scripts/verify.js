@@ -141,15 +141,9 @@ function validateStateFile(stateCode, indexEntry) {
     for (const agency of data.agencies) {
       if (!agency.agencyName) issues.push('Agency missing agencyName');
       if (!agency.agencyType) issues.push('Agency missing agencyType');
-      if (typeof agency.isRequired !== 'boolean') issues.push('Agency missing isRequired boolean');
-
-      if (agency.isRequired) {
-        if (!agency.bondingDescription) issues.push(`${agency.abbreviation || 'Agency'}: missing bondingDescription`);
-        if (!agency.sourceUrl) issues.push(`${agency.abbreviation || 'Agency'}: missing sourceUrl`);
-        if (agency.sourceUrl && !agency.sourceUrl.startsWith('http')) {
-          issues.push(`${agency.abbreviation || 'Agency'}: invalid sourceUrl`);
-        }
-      }
+      if (!['prequal', 'award', 'check'].includes(agency.qualificationStage)) issues.push('Missing bid stage');
+      if (!agency.notes || !agency.lastChecked) issues.push('Missing review');
+      if (!agency.sourceUrl?.startsWith('https://')) issues.push('Missing official link');
     }
   }
 
@@ -169,7 +163,7 @@ function validateStateFile(stateCode, indexEntry) {
     pass(`${stateCode}.json structure is valid`);
   }
 
-  const hasPrequal = data.agencies?.some(a => a.isRequired) || false;
+  const hasPrequal = data.agencies?.some(a => a.qualificationStage === 'prequal') || false;
   return { issues: issues.length, agencyCount: data.agencies?.length || 0, hasPrequal };
 }
 

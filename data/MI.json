@@ -5,37 +5,12 @@
     {
       "agencyName": "Michigan Department of Transportation",
       "abbreviation": "MDOT",
-      "isRequired": true,
-      "threshold": "$0",
-      "thresholdValue": 0,
-      "thresholdDescription": "Required for MDOT contracts",
-      "programTypes": [
-        "Standard Prequalification"
-      ],
-      "bondingRequired": true,
-      "bondingDescription": "Bid bond, performance and payment bonds",
-      "capacityFormula": "Maximum bidding capacity from financial review",
-      "requiredDocuments": [
-        "CPA-audited financial statement",
-        "Prequalification application",
-        "Experience summary"
-      ],
-      "renewalFrequency": "Annual",
-      "applicationUrl": "https://www.michigan.gov/mdot/business/contracts/prequalification",
-      "contactEmail": null,
-      "processingTime": "30 days",
-      "workCategories": [
-        "Earthwork",
-        "Paving",
-        "Structures",
-        "Traffic",
-        "Electrical"
-      ],
-      "sourceUrl": "https://www.michigan.gov/mdot/business/contracts/prequalification",
-      "notes": "MDOT requires prequalification for all prime contractors on state highway projects.",
       "agencyType": "dot",
-      "lastChecked": "2026-02-06"
+      "qualificationStage": "prequal",
+      "notes": "MDOT requires qualification to bid or perform covered work. Match your approved categories to the bid, including specialty items such as painting or pavement markings.",
+      "sourceUrl": "https://www.michigan.gov/mdot/business/contractors/prequalification",
+      "lastChecked": "2026-12-29"
     }
   ],
-  "lastChecked": "2026-02-06"
+  "lastChecked": "2026-12-29"
 }

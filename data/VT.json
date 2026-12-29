@@ -5,35 +5,12 @@
     {
       "agencyName": "Vermont Agency of Transportation",
       "abbreviation": "VTrans",
-      "isRequired": true,
-      "threshold": "$0",
-      "thresholdValue": 0,
-      "thresholdDescription": "Required for VTrans contracts",
-      "programTypes": [
-        "Standard Prequalification"
-      ],
-      "bondingRequired": true,
-      "bondingDescription": "Performance and payment bonds",
-      "capacityFormula": "Based on financial statement and experience",
-      "requiredDocuments": [
-        "CPA-audited financial statement",
-        "Prequalification application",
-        "Experience record"
-      ],
-      "renewalFrequency": "Annual",
-      "applicationUrl": "https://vtrans.vermont.gov/highway/contractor-info/prequalification",
-      "contactEmail": null,
-      "processingTime": "30 days",
-      "workCategories": [
-        "Highway",
-        "Bridge",
-        "Traffic"
-      ],
-      "sourceUrl": "https://vtrans.vermont.gov/highway/contractor-info/prequalification",
-      "notes": "VTrans requires prequalification for prime contractors on state highway projects.",
       "agencyType": "dot",
-      "lastChecked": "2026-02-06"
+      "qualificationStage": "prequal",
+      "notes": "Review VTrans construction qualification procedures before ordering a proposal. Potential prime bidders must include the proposal request form.",
+      "sourceUrl": "https://vtrans.vermont.gov/contract-admin/resources/construction-contracting",
+      "lastChecked": "2026-12-29"
     }
   ],
-  "lastChecked": "2026-02-06"
+  "lastChecked": "2026-12-29"
 }

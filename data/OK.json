@@ -5,36 +5,12 @@
     {
       "agencyName": "Oklahoma Department of Transportation",
       "abbreviation": "ODOT",
-      "isRequired": true,
-      "threshold": "$0",
-      "thresholdValue": 0,
-      "thresholdDescription": "Required for ODOT contracts",
-      "programTypes": [
-        "Standard Prequalification"
-      ],
-      "bondingRequired": true,
-      "bondingDescription": "Bid bond, performance and payment bonds",
-      "capacityFormula": "Bidding capacity based on net working capital",
-      "requiredDocuments": [
-        "CPA-audited financial statement",
-        "Prequalification application",
-        "Experience record"
-      ],
-      "renewalFrequency": "Annual",
-      "applicationUrl": "https://oklahoma.gov/odot/doing-business/prequalification.html",
-      "contactEmail": null,
-      "processingTime": "30 days",
-      "workCategories": [
-        "Highway",
-        "Bridge",
-        "Traffic",
-        "Maintenance"
-      ],
-      "sourceUrl": "https://oklahoma.gov/odot/doing-business/prequalification.html",
-      "notes": "Oklahoma DOT requires prequalification for all prime contractors on state highway projects.",
       "agencyType": "dot",
-      "lastChecked": "2026-02-06"
+      "qualificationStage": "prequal",
+      "notes": "Oklahoma generally limits bids on commission construction and maintenance contracts to prequalified contractors. Review the rule for exceptions before applying.",
+      "sourceUrl": "https://oklahoma.gov/content/dam/ok/en/odot/about-us/contact-us/office-engineer/Title%20730%20-%20Oklahoma%20Administrative%20Rules.pdf",
+      "lastChecked": "2026-12-29"
     }
   ],
-  "lastChecked": "2026-02-06"
+  "lastChecked": "2026-12-29"
 }

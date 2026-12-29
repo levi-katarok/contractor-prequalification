@@ -5,38 +5,12 @@
     {
       "agencyName": "Maryland Department of Transportation State Highway Administration",
       "abbreviation": "MDOT SHA",
-      "isRequired": true,
-      "threshold": "$0",
-      "thresholdValue": 0,
-      "thresholdDescription": "Required for MDOT SHA contracts",
-      "programTypes": [
-        "Standard Prequalification"
-      ],
-      "bondingRequired": true,
-      "bondingDescription": "Bid bond, performance and payment bonds",
-      "capacityFormula": "Maximum bidding capacity based on financial analysis",
-      "requiredDocuments": [
-        "CPA-audited financial statement",
-        "Prequalification application",
-        "Experience summary",
-        "Equipment schedule"
-      ],
-      "renewalFrequency": "Annual",
-      "applicationUrl": "https://www.roads.maryland.gov/mdotsha/pages/index.aspx?pageid=471",
-      "contactEmail": null,
-      "processingTime": "30-45 days",
-      "workCategories": [
-        "Highway",
-        "Bridge",
-        "Traffic",
-        "Electrical",
-        "Landscape"
-      ],
-      "sourceUrl": "https://www.roads.maryland.gov/mdotsha/pages/index.aspx?pageid=471",
-      "notes": "MDOT SHA requires prequalification for all prime bidders on state highway contracts.",
       "agencyType": "dot",
-      "lastChecked": "2026-02-06"
+      "qualificationStage": "check",
+      "notes": "Use the State Highway Administration’s Contractor’s Information Center and Bid Express to locate the project documents. Check the notice for bidder eligibility and submission requirements.",
+      "sourceUrl": "https://roads.maryland.gov/mdotsha/pages/index.aspx?PageId=778",
+      "lastChecked": "2026-12-29"
     }
   ],
-  "lastChecked": "2026-02-06"
+  "lastChecked": "2026-12-29"
 }

@@ -33,7 +33,7 @@ function buildIndex() {
     const data = JSON.parse(readFileSync(path.join(DATA_DIR, file), 'utf-8'));
 
     const agencies = data.agencies || [];
-    const hasPrequal = agencies.some(a => a.isRequired);
+    const hasPrequal = agencies.some(a => a.qualificationStage === 'prequal');
 
     entries.push({
       type: 'state',
@@ -45,7 +45,7 @@ function buildIndex() {
       agencies: agencies.map(a => ({
         name: a.agencyName,
         abbreviation: a.abbreviation,
-        isRequired: a.isRequired
+        qualificationStage: a.qualificationStage
       })),
       url: `/state/${stateCode.toLowerCase()}/`
     });

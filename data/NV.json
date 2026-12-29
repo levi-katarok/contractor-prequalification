@@ -5,38 +5,12 @@
     {
       "agencyName": "Nevada Department of Transportation",
       "abbreviation": "NDOT",
-      "isRequired": true,
-      "threshold": "$0",
-      "thresholdValue": 0,
-      "thresholdDescription": "Required for NDOT contracts",
-      "programTypes": [
-        "Standard Prequalification"
-      ],
-      "bondingRequired": true,
-      "bondingDescription": "Bid bond, performance and payment bonds",
-      "capacityFormula": "Net working capital formula with experience factor",
-      "requiredDocuments": [
-        "CPA-audited financial statement",
-        "Prequalification application",
-        "Experience record",
-        "Nevada contractor license"
-      ],
-      "renewalFrequency": "Annual",
-      "applicationUrl": "https://www.dot.nv.gov/doing-business/contractors/prequalification",
-      "contactEmail": null,
-      "processingTime": "30 days",
-      "workCategories": [
-        "Highway",
-        "Bridge",
-        "Traffic",
-        "Electrical",
-        "Landscape"
-      ],
-      "sourceUrl": "https://www.dot.nv.gov/doing-business/contractors/prequalification",
-      "notes": "NDOT requires prequalification for all prime contractors. Nevada also requires a state contractor license.",
       "agencyType": "dot",
-      "lastChecked": "2026-02-06"
+      "qualificationStage": "prequal",
+      "notes": "NDOT directs construction bidders to complete prequalification and obtain plan documents. Check the license and work requirements in the project advertisement.",
+      "sourceUrl": "https://www.dot.nv.gov/doing-business/contractors-construction",
+      "lastChecked": "2026-12-29"
     }
   ],
-  "lastChecked": "2026-02-06"
+  "lastChecked": "2026-12-29"
 }

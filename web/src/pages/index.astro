@@ -1,4 +1,5 @@
 ---
+import BidTools from '../components/BidTools.astro';
 import Layout from '../layouts/Layout.astro';
 import indexData from '../../../data/index.json';
 
@@ -13,9 +14,9 @@ const statesWithPrequal = states.filter(s => indexData.states[s]?.hasPrequalific
 const statesWithoutPrequal = states.filter(s => !indexData.states[s]?.hasPrequalification);
 ---
 
-<Layout title="DOT contractor prequalification by state" description="Find contractor prequalification information for transportation projects in all 50 states and Washington, DC. Check application links and required documents.">
+<Layout title="DOT contractor prequalification by state" description="Find contractor prequalification information for transportation projects in all 50 states and Washington, DC. Find bid instructions and official agency sources.">
   <!-- Title -->
-  <header class="mb-12">
+  <header class="mb-7">
     <h1 class="font-serif text-4xl text-stone-900 mb-3">
       Contractor Prequalification
     </h1>
@@ -31,7 +32,7 @@ const statesWithoutPrequal = states.filter(s => !indexData.states[s]?.hasPrequal
   </header>
 
   <!-- Search -->
-  <section class="mb-16 relative">
+  <section class="mb-6 relative">
     <label for="search" class="block text-sm text-stone-500 mb-2">
       Search by state
     </label>
@@ -49,6 +50,8 @@ const statesWithoutPrequal = states.filter(s => !indexData.states[s]?.hasPrequal
       <p id="results-count" aria-live="polite" class="text-sm text-stone-400 mt-4 pt-4 border-t border-stone-200"></p>
     </div>
   </section>
+
+  <BidTools />
 
   <!-- States Grid -->
   <section id="states-section">
@@ -78,24 +81,12 @@ const statesWithoutPrequal = states.filter(s => !indexData.states[s]?.hasPrequal
     )}
 
     <div class="flex items-center gap-6 mt-4 text-xs text-stone-500">
-      <span class="flex items-center gap-1"><span class="inline-block shrink-0 w-2 h-2 rounded-full bg-green-600"></span> Has DOT prequalification ({statesWithPrequal.length})</span>
-      <span class="flex items-center gap-1"><span class="inline-block shrink-0 w-2 h-2 rounded-full bg-stone-300"></span> No formal program ({statesWithoutPrequal.length})</span>
+      <span class="flex items-center gap-1"><span class="inline-block shrink-0 w-2 h-2 rounded-full bg-green-600"></span> Prequalification guidance ({statesWithPrequal.length})</span>
+      <span class="flex items-center gap-1"><span class="inline-block shrink-0 w-2 h-2 rounded-full bg-stone-300"></span> Other bid guidance ({statesWithoutPrequal.length})</span>
     </div>
   </section>
 
-  <!-- About -->
-  <aside class="mt-16 pt-8 border-t border-stone-200 text-sm text-stone-600 max-w-xl leading-relaxed">
-    <p class="mb-4">
-      Most state Departments of Transportation require contractors to be prequalified before
-      bidding on highway construction projects. Prequalification evaluates financial capacity,
-      experience, and equipment to determine a contractor's maximum bidding capacity.
-    </p>
-    <p>
-      This site compiles prequalification requirements from state DOT websites.
-      <strong>Phase 1</strong> covers state DOTs only. Data is manually verified —
-      see individual state pages for source links.
-    </p>
-  </aside>
+  <p class="mt-8 text-sm text-stone-600">Each guide covers state transportation bids. Check the current advertisement for work classes, deadlines and exceptions. Local projects can have separate rules.</p>
 </Layout>
 
 <style>
@@ -129,7 +120,7 @@ const statesWithoutPrequal = states.filter(s => !indexData.states[s]?.hasPrequal
 
     const statusSpan = document.createElement('span');
     statusSpan.className = `text-xs ml-2 ${entry.hasPrequal ? 'text-green-700' : 'text-stone-400'}`;
-    statusSpan.textContent = entry.hasPrequal ? 'Has prequalification' : 'No formal program';
+    statusSpan.textContent = entry.hasPrequal ? 'Prequalification guidance' : 'Other bid guidance';
 
     link.appendChild(textSpan);
     link.appendChild(statusSpan);

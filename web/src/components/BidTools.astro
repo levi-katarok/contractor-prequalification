@@ -1,0 +1,81 @@
+---
+import { states } from '../../../data/index.json';
+
+const code = Astro.params.state?.toUpperCase() as keyof typeof states | undefined;
+const state = code && states[code]?.name;
+const tag = state ? 'state:' + code!.toLowerCase() : 'digest';
+const toolkit = new URL('https://davisbaconwages.com/toolkit/');
+toolkit.searchParams.set('utm_source', Astro.site!.hostname);
+toolkit.searchParams.set('utm_medium', 'referral');
+toolkit.searchParams.set('utm_campaign', 'contractor_toolkit');
+toolkit.searchParams.set('utm_content', code?.toLowerCase() || 'national');
+---
+<section class="my-10 grid gap-6 rounded-xl border border-stone-200 bg-stone-50 p-5 sm:p-6 md:grid-cols-[1.25fr_1fr]" aria-label="Contractor tools">
+  <div class="min-w-0">
+    <h2 class="font-serif text-xl text-stone-900">{state ? state + ' wage alerts' : 'Weekly wage updates'}</h2>
+    <p class="mt-1 text-sm text-stone-700">
+      {state ? 'Get an email when Davis-Bacon wage determinations change in ' + state + '.' : 'Get the free weekly Davis-Bacon wage digest for all 50 states and DC.'}
+    </p>
+    <form class="mt-4" data-wage-alert data-tag={tag} action="https://davis-bacon-wage-subscribe.levi-7ff.workers.dev" method="post">
+      <input name="company" type="text" tabindex="-1" autocomplete="off" hidden />
+      <div class="flex flex-col gap-2 sm:flex-row md:flex-col lg:flex-row">
+        <label class="sr-only" for="wage-email">Email address</label>
+        <input id="wage-email" class="min-w-0 w-full bg-white rounded-md border border-stone-400 px-3 py-2" type="email" autocomplete="email" name="email" placeholder="you@company.com" maxlength="254" required />
+        <button class="shrink-0 rounded-md bg-emerald-800 px-4 py-2 font-semibold text-white hover:bg-emerald-900 disabled:opacity-60" type="submit" disabled>Subscribe free</button>
+      </div>
+      <p class="mt-2 text-sm font-medium text-stone-700" role="status" aria-live="polite">New subscribers need to confirm by email.</p>
+      <p class="mt-2 text-xs leading-relaxed text-stone-600"><span data-disclosure>Free wage alerts plus occasional contractor resources from us and selected partners. Unsubscribe anytime.</span> <a class="underline" href="https://davisbaconwages.com/privacy/">Privacy</a></p>
+      <noscript><a href="https://davisbaconwages.com/" class="underline">Visit Davis-Bacon Wages to sign up with JavaScript enabled.</a></noscript>
+    </form>
+  </div>
+  <div class="border-t border-stone-200 pt-5 md:border-t-0 md:pt-0 md:border-l md:pl-6">
+    <h2 class="font-serif text-xl text-stone-900">Davis-Bacon Contractor Toolkit</h2>
+    <p class="mt-1 text-sm text-stone-700">Estimate wages and fringe benefits in Excel, then use the workbook to price your bid.</p>
+    <a data-toolkit class="mt-4 inline-block rounded-md bg-stone-900 px-4 py-2 font-semibold text-white hover:bg-stone-700" href={toolkit}>View the $19 toolkit</a>
+    <p class="mt-2 text-sm text-stone-600">One-time purchase in USD. No subscription.</p>
+  </div>
+</section>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('[data-wage-alert]')!;
+  const submit = form.querySelector('button')!;
+  const message = form.querySelector<HTMLElement>('[role=status]')!;
+  const tag = form.dataset.tag!;
+  function track(event: string) {
+    const analytics = window as Window & { gtag?: (...args: unknown[]) => void };
+    analytics.gtag?.('event', event, { alert_scope: tag });
+  }
+  document.querySelector('[data-toolkit]')?.addEventListener('click', () => track('toolkit_click'));
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    if (submit.disabled) return;
+    const data = new FormData(form);
+    submit.disabled = true;
+    message.textContent = 'Submitting your request…';
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 15000);
+    try {
+      const response = await fetch(form.action, {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        signal: controller.signal,
+        body: JSON.stringify({
+          email: data.get('email'), company: data.get('company'), tags: [tag],
+          pageType: tag === 'digest' ? 'updates' : 'state',
+          referrerUrl: location.origin + location.pathname,
+          disclosureVersion: '2026-06-18-partner-resources-v1',
+          disclosureText: form.querySelector('[data-disclosure]')!.textContent
+        })
+      });
+      if (!response.ok || !(await response.json()).ok) throw new Error();
+      form.reset();
+      message.textContent = 'Request received. New subscriber? Click the confirmation link in your email to start alerts. Check spam if you don’t see it.';
+      track('wage_signup_requested');
+    } catch {
+      message.textContent = 'We couldn’t confirm your request. Check your inbox, then try again if needed.';
+    } finally {
+      clearTimeout(timer);
+      submit.disabled = false;
+    }
+  });
+  submit.disabled = false;
+</script>

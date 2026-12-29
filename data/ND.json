@@ -5,28 +5,12 @@
     {
       "agencyName": "North Dakota Department of Transportation",
       "abbreviation": "NDDOT",
-      "isRequired": false,
-      "threshold": null,
-      "thresholdValue": null,
-      "thresholdDescription": "Not required; bonding-based qualification",
-      "programTypes": [],
-      "bondingRequired": true,
-      "bondingDescription": "Bid bond, performance and payment bonds",
-      "capacityFormula": null,
-      "requiredDocuments": [
-        "Bid bond",
-        "ND contractor license"
-      ],
-      "renewalFrequency": null,
-      "applicationUrl": null,
-      "contactEmail": null,
-      "processingTime": null,
-      "workCategories": [],
-      "sourceUrl": "https://www.dot.nd.gov/business/contractors.htm",
-      "notes": "North Dakota DOT does not have a formal prequalification program. Contractors qualify through bonding and licensing.",
       "agencyType": "dot",
-      "lastChecked": "2026-02-06"
+      "qualificationStage": "prequal",
+      "notes": "NDDOT’s standard specifications call for receipt of the contractor’s prequalification statement at least ten business days before bid opening. Check project amendments for changes.",
+      "sourceUrl": "https://www.dot.nd.gov/sites/www/files/documents/Standard%20Specifications/2022%20Standard%20Specifications%20for%20Road%20and%20Bridge%20Construction.pdf",
+      "lastChecked": "2026-12-29"
     }
   ],
-  "lastChecked": "2026-02-06"
+  "lastChecked": "2026-12-29"
 }

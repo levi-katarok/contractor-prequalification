@@ -5,35 +5,12 @@
     {
       "agencyName": "Rhode Island Department of Transportation",
       "abbreviation": "RIDOT",
-      "isRequired": true,
-      "threshold": "$0",
-      "thresholdValue": 0,
-      "thresholdDescription": "Required for RIDOT contracts",
-      "programTypes": [
-        "Standard Prequalification"
-      ],
-      "bondingRequired": true,
-      "bondingDescription": "Performance and payment bonds",
-      "capacityFormula": "Based on financial review and experience",
-      "requiredDocuments": [
-        "CPA-audited financial statement",
-        "Prequalification application",
-        "Experience record"
-      ],
-      "renewalFrequency": "Annual",
-      "applicationUrl": "https://www.dot.ri.gov/business/contractorinfo.php",
-      "contactEmail": null,
-      "processingTime": "30 days",
-      "workCategories": [
-        "Highway",
-        "Bridge",
-        "Traffic"
-      ],
-      "sourceUrl": "https://www.dot.ri.gov/business/contractorinfo.php",
-      "notes": "RIDOT requires prequalification for prime contractors on state highway projects.",
       "agencyType": "dot",
-      "lastChecked": "2026-02-06"
+      "qualificationStage": "check",
+      "notes": "Use RIDOT’s bidding page to locate the solicitation. Sign into Ocean State Procures and check the Collaboration Center for agency answers and project-specific conditions.",
+      "sourceUrl": "https://www.dot.ri.gov/ridotbidding/",
+      "lastChecked": "2026-12-29"
     }
   ],
-  "lastChecked": "2026-02-06"
+  "lastChecked": "2026-12-29"
 }

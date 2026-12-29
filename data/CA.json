@@ -5,40 +5,12 @@
     {
       "agencyName": "California Department of Transportation",
       "abbreviation": "Caltrans",
-      "isRequired": true,
-      "threshold": "$0",
-      "thresholdValue": 0,
-      "thresholdDescription": "Required for all Caltrans contracts",
-      "programTypes": [
-        "Standard Prequalification",
-        "Annual Prequalification"
-      ],
-      "bondingRequired": true,
-      "bondingDescription": "Bid bond (10%), performance bond, payment bond",
-      "capacityFormula": "Maximum bidding capacity based on net worth and bonding capacity",
-      "requiredDocuments": [
-        "CPA-audited financial statement",
-        "Contractor license verification",
-        "DIR registration",
-        "Experience questionnaire",
-        "Safety record"
-      ],
-      "renewalFrequency": "Annual",
-      "applicationUrl": "https://dot.ca.gov/programs/construction/prequalification",
-      "contactEmail": "prequalification@dot.ca.gov",
-      "processingTime": "30-60 days",
-      "workCategories": [
-        "Highway",
-        "Bridge",
-        "Electrical",
-        "Landscape",
-        "Environmental"
-      ],
-      "sourceUrl": "https://dot.ca.gov/programs/construction/prequalification",
-      "notes": "Caltrans requires prequalification for all prime contractors. California also requires a state contractor license (CSLB) and DIR registration for public works.",
       "agencyType": "dot",
-      "lastChecked": "2026-02-06"
+      "qualificationStage": "check",
+      "notes": "For major highway construction bids, request a Caltrans Bidder ID before starting the electronic bid. Check the project notice for licensing and any additional qualification requirements.",
+      "sourceUrl": "https://ppmoe.dot.ca.gov/des/oe/docs/ElectronicBiddingGuide.pdf",
+      "lastChecked": "2026-12-29"
     }
   ],
-  "lastChecked": "2026-02-06"
+  "lastChecked": "2026-12-29"
 }

@@ -5,39 +5,12 @@
     {
       "agencyName": "South Carolina Department of Transportation",
       "abbreviation": "SCDOT",
-      "isRequired": true,
-      "threshold": "$0",
-      "thresholdValue": 0,
-      "thresholdDescription": "Required for all SCDOT contracts",
-      "programTypes": [
-        "Standard Prequalification"
-      ],
-      "bondingRequired": true,
-      "bondingDescription": "Bid bond, performance and payment bonds",
-      "capacityFormula": "Maximum bidding capacity based on financial data",
-      "requiredDocuments": [
-        "CPA-audited financial statement",
-        "Prequalification application",
-        "Experience record",
-        "Equipment list"
-      ],
-      "renewalFrequency": "Annual",
-      "applicationUrl": "https://www.scdot.org/doing/doing-prequalification.aspx",
-      "contactEmail": null,
-      "processingTime": "30 days",
-      "workCategories": [
-        "Highway",
-        "Bridge",
-        "Traffic",
-        "Electrical",
-        "Guardrail",
-        "Landscaping"
-      ],
-      "sourceUrl": "https://www.scdot.org/doing/doing-prequalification.aspx",
-      "notes": "SCDOT requires prequalification for all prime contractors on state highway projects.",
       "agencyType": "dot",
-      "lastChecked": "2026-02-06"
+      "qualificationStage": "prequal",
+      "notes": "First-time prime applicants should use SCDOT’s long form. The agency distinguishes prime qualification from subcontract work.",
+      "sourceUrl": "https://www.scdot.org/business/business-contractor-pre.html",
+      "lastChecked": "2026-12-29"
     }
   ],
-  "lastChecked": "2026-02-06"
+  "lastChecked": "2026-12-29"
 }

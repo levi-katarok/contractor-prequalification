@@ -5,27 +5,12 @@
     {
       "agencyName": "Montana Department of Transportation",
       "abbreviation": "MDT",
-      "isRequired": false,
-      "threshold": null,
-      "thresholdValue": null,
-      "thresholdDescription": "Not required; bonding-based qualification",
-      "programTypes": [],
-      "bondingRequired": true,
-      "bondingDescription": "Performance and payment bonds required",
-      "capacityFormula": null,
-      "requiredDocuments": [
-        "Bid bond"
-      ],
-      "renewalFrequency": null,
-      "applicationUrl": null,
-      "contactEmail": null,
-      "processingTime": null,
-      "workCategories": [],
-      "sourceUrl": "https://www.mdt.mt.gov/business/contracting/",
-      "notes": "Montana DOT does not require formal prequalification. Contractors qualify through bonding.",
       "agencyType": "dot",
-      "lastChecked": "2026-02-06"
+      "qualificationStage": "check",
+      "notes": "Request a vendor number from MDT’s Construction Contracting Bureau. You’ll use it for Project Bids, Bid Express and the plan holders list. Check the bid package for further qualifications.",
+      "sourceUrl": "https://www.mdt.mt.gov/business/contracting/primer.aspx",
+      "lastChecked": "2026-12-29"
     }
   ],
-  "lastChecked": "2026-02-06"
+  "lastChecked": "2026-12-29"
 }
