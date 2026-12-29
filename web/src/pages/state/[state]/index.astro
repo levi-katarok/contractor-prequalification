@@ -6,56 +6,22 @@ import path from 'path';
 export async function getStaticPaths() {
   const dataDir = path.join(process.cwd(), '..', 'data');
 
-  try {
-    const files = await fs.readdir(dataDir);
-    const stateFiles = files.filter(f => f.endsWith('.json') && f !== 'index.json');
-
-    return stateFiles.map(file => {
-      const state = file.replace('.json', '').toLowerCase();
-      return { params: { state } };
-    });
-  } catch (e) {
-    return [];
-  }
+  const files = await fs.readdir(dataDir);
+  return files.filter(file => /^[A-Z]{2}\.json$/.test(file)).map(file => ({
+    params: { state: file.slice(0, 2).toLowerCase() }
+  }));
 }
 
 const { state } = Astro.params;
-const stateUpper = state?.toUpperCase() || '';
-
-// State name lookup
-const stateNames: Record<string, string> = {
-  'AL': 'Alabama', 'AK': 'Alaska', 'AZ': 'Arizona', 'AR': 'Arkansas', 'CA': 'California',
-  'CO': 'Colorado', 'CT': 'Connecticut', 'DE': 'Delaware', 'DC': 'District of Columbia', 'FL': 'Florida',
-  'GA': 'Georgia', 'HI': 'Hawaii', 'ID': 'Idaho', 'IL': 'Illinois', 'IN': 'Indiana',
-  'IA': 'Iowa', 'KS': 'Kansas', 'KY': 'Kentucky', 'LA': 'Louisiana', 'ME': 'Maine',
-  'MD': 'Maryland', 'MA': 'Massachusetts', 'MI': 'Michigan', 'MN': 'Minnesota', 'MS': 'Mississippi',
-  'MO': 'Missouri', 'MT': 'Montana', 'NE': 'Nebraska', 'NV': 'Nevada', 'NH': 'New Hampshire',
-  'NJ': 'New Jersey', 'NM': 'New Mexico', 'NY': 'New York', 'NC': 'North Carolina', 'ND': 'North Dakota',
-  'OH': 'Ohio', 'OK': 'Oklahoma', 'OR': 'Oregon', 'PA': 'Pennsylvania',
-  'RI': 'Rhode Island', 'SC': 'South Carolina', 'SD': 'South Dakota', 'TN': 'Tennessee', 'TX': 'Texas',
-  'UT': 'Utah', 'VT': 'Vermont', 'VA': 'Virginia', 'WA': 'Washington',
-  'WV': 'West Virginia', 'WI': 'Wisconsin', 'WY': 'Wyoming'
-};
-
-const stateName = stateNames[stateUpper] || stateUpper;
-
-// Load state data
-const dataDir = path.join(process.cwd(), '..', 'data');
-let stateData: any = { state: stateUpper, agencies: [] };
-
-try {
-  const dataPath = path.join(dataDir, `${stateUpper}.json`);
-  const content = await fs.readFile(dataPath, 'utf-8');
-  stateData = JSON.parse(content);
-} catch (e) {
-  // File doesn't exist
-}
-
+const stateUpper = state!.toUpperCase();
+const file = path.join(process.cwd(), '..', 'data', `${stateUpper}.json`);
+const stateData = JSON.parse(await fs.readFile(file, 'utf8'));
+const stateName = stateData.stateName;
 const agencies = stateData.agencies || [];
 const hasPrequal = agencies.some((a: any) => a.isRequired);
 ---
 
-<Layout title={`${stateName} Contractor Prequalification`} description={`Contractor prequalification requirements for ${stateName} DOT and public agencies.`}>
+<Layout title={`${stateName} DOT contractor prequalification`} description={`Check ${stateName} contractor prequalification information for transportation bids. Find agency contacts, application details and document requirements.`}>
   <!-- Breadcrumb -->
   <nav class="text-sm text-stone-500 mb-8">
     <a href="/" class="hover:text-stone-900 underline">Home</a>
@@ -66,9 +32,9 @@ const hasPrequal = agencies.some((a: any) => a.isRequired);
   <!-- Header -->
   <header class="mb-12">
     <h1 class="font-serif text-4xl text-stone-900 mb-2">
-      {stateName}
+      {stateName} DOT contractor prequalification
     </h1>
-    <div class="flex items-center gap-4 mt-3">
+    <div class="flex flex-wrap items-center gap-4 mt-3">
       <span class={`inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-sm font-medium ${hasPrequal ? 'bg-green-100 text-green-800' : 'bg-stone-100 text-stone-600'}`}>
         <span class={`w-2 h-2 rounded-full ${hasPrequal ? 'bg-green-600' : 'bg-stone-400'}`}></span>
         {hasPrequal ? 'Has prequalification program' : 'No formal prequalification'}
@@ -200,4 +166,11 @@ const hasPrequal = agencies.some((a: any) => a.isRequired);
       )}
     </section>
   ))}
+  <aside class="mt-12 border-t border-stone-200 pt-6">
+    <h2 class="font-serif text-xl mb-3">More resources for {stateName} bids</h2>
+    <ul class="space-y-2 text-sm underline underline-offset-4">
+      <li><a href={`https://davisbaconwages.com/state/${state}/`}>{stateName} Davis-Bacon wage rates</a></li>
+      <li><a href={`https://apprenticeshipratios.com/state/${state}/`}>Public works apprenticeship ratios in {stateName}</a></li>
+    </ul>
+  </aside>
 </Layout>

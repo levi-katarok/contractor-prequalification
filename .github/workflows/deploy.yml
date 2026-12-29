@@ -43,6 +43,9 @@ jobs:
         working-directory: web
         run: npm run build
 
+      - name: Check all public pages and sitemaps
+        run: node scripts/audit-site.js
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:

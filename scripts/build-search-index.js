@@ -47,7 +47,7 @@ function buildIndex() {
         abbreviation: a.abbreviation,
         isRequired: a.isRequired
       })),
-      url: `/state/${stateCode.toLowerCase()}`
+      url: `/state/${stateCode.toLowerCase()}/`
     });
   }
 

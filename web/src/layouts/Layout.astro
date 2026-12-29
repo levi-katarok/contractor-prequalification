@@ -1,12 +1,34 @@
 ---
-import '../styles/global.css'
+import '../styles/global.css';
+import { lastUpdated } from '../../../data/index.json';
 
 interface Props {
   title: string;
-  description?: string;
+  description: string;
 }
 
-const { title, description = "State-by-state contractor prequalification requirements for public agency construction projects." } = Astro.props;
+const { title, description } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const siteName = 'Contractor Prequalification';
+const pageTitle = title === 'About' ? `About ${siteName}` : title;
+const updated = new Date(lastUpdated).toLocaleDateString('en-US', {
+  month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC'
+});
+const home = Astro.url.pathname === '/';
+const schema = home ? {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: siteName,
+  url: Astro.site?.href,
+  description
+} : {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: siteName, item: Astro.site?.href },
+    { '@type': 'ListItem', position: 2, name: pageTitle, item: canonical.href }
+  ]
+};
 ---
 
 <!doctype html>
@@ -14,25 +36,34 @@ const { title, description = "State-by-state contractor prequalification require
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
     <meta name="description" content={description} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-
+    <link rel="canonical" href={canonical} />
+    <meta property="og:type" content={home ? 'website' : 'article'} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:site_name" content={siteName} />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={description} />
+    <script type="application/ld+json" set:html={JSON.stringify(schema)} />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
     <meta name="generator" content={Astro.generator} />
-    <title>{title} | Contractor Prequalification</title>
   </head>
   <body class="bg-stone-50 min-h-screen font-sans text-stone-800">
     <header class="border-b border-stone-200">
       <div class="max-w-4xl mx-auto px-6 py-4">
-        <nav class="flex items-center justify-between">
+        <nav class="flex flex-wrap items-center justify-between gap-3">
           <a href="/" class="font-serif text-xl text-stone-900 hover:text-stone-600">
             Contractor Prequalification
           </a>
           <div class="flex items-center gap-6 text-sm">
             <a href="/" class="text-stone-600 hover:text-stone-900">Home</a>
-            <a href="/about" class="text-stone-600 hover:text-stone-900">About</a>
+            <a href="/about/" class="text-stone-600 hover:text-stone-900">About</a>
           </div>
         </nav>
       </div>
@@ -46,10 +77,10 @@ const { title, description = "State-by-state contractor prequalification require
       <div class="max-w-4xl mx-auto px-6 py-8 text-sm text-stone-500">
         <p class="mb-2">
           Data compiled from state DOT websites and agency portals.
-          This is an unofficial resource — verify requirements directly with state agencies for compliance.
+          Confirm current requirements with the contracting agency before you bid.
         </p>
         <p class="text-stone-400">
-          Last update: {new Date().toLocaleDateString()}
+          Data updated <time datetime={lastUpdated}>{updated}</time>
         </p>
       </div>
     </footer>

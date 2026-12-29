@@ -1,51 +1,19 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { promises as fs } from 'fs';
-import path from 'path';
+import indexData from '../../../data/index.json';
 
-// Load index data at build time
-const dataDir = path.join(process.cwd(), '..', 'data');
-let indexData = { states: {} as Record<string, {name: string, agencyCount: number, hasPrequalification: boolean}>, lastUpdated: '' };
-
-try {
-  const indexPath = path.join(dataDir, 'index.json');
-  const content = await fs.readFile(indexPath, 'utf-8');
-  indexData = JSON.parse(content);
-} catch (e) {
-  // Index doesn't exist yet, use defaults
-}
-
-const states = Object.keys(indexData.states).sort();
-
-// Format last updated date
-const lastUpdated = indexData.lastUpdated
-  ? new Date(indexData.lastUpdated).toLocaleDateString('en-US', {
-      year: 'numeric',
-      month: 'long',
-      day: 'numeric'
-    })
-  : null;
-
-// State name lookup
-const stateNames: Record<string, string> = {
-  'AL': 'Alabama', 'AK': 'Alaska', 'AZ': 'Arizona', 'AR': 'Arkansas', 'CA': 'California',
-  'CO': 'Colorado', 'CT': 'Connecticut', 'DE': 'Delaware', 'DC': 'District of Columbia', 'FL': 'Florida',
-  'GA': 'Georgia', 'HI': 'Hawaii', 'ID': 'Idaho', 'IL': 'Illinois', 'IN': 'Indiana',
-  'IA': 'Iowa', 'KS': 'Kansas', 'KY': 'Kentucky', 'LA': 'Louisiana', 'ME': 'Maine',
-  'MD': 'Maryland', 'MA': 'Massachusetts', 'MI': 'Michigan', 'MN': 'Minnesota', 'MS': 'Mississippi',
-  'MO': 'Missouri', 'MT': 'Montana', 'NE': 'Nebraska', 'NV': 'Nevada', 'NH': 'New Hampshire',
-  'NJ': 'New Jersey', 'NM': 'New Mexico', 'NY': 'New York', 'NC': 'North Carolina', 'ND': 'North Dakota',
-  'OH': 'Ohio', 'OK': 'Oklahoma', 'OR': 'Oregon', 'PA': 'Pennsylvania',
-  'RI': 'Rhode Island', 'SC': 'South Carolina', 'SD': 'South Dakota', 'TN': 'Tennessee', 'TX': 'Texas',
-  'UT': 'Utah', 'VT': 'Vermont', 'VA': 'Virginia', 'WA': 'Washington',
-  'WV': 'West Virginia', 'WI': 'Wisconsin', 'WY': 'Wyoming'
-};
+const states = (Object.keys(indexData.states) as Array<keyof typeof indexData.states>).sort((a, b) =>
+  indexData.states[a].name.localeCompare(indexData.states[b].name)
+);
+const lastUpdated = new Date(indexData.lastUpdated).toLocaleDateString('en-US', {
+  month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC'
+});
 
 const statesWithPrequal = states.filter(s => indexData.states[s]?.hasPrequalification);
 const statesWithoutPrequal = states.filter(s => !indexData.states[s]?.hasPrequalification);
 ---
 
-<Layout title="Contractor Prequalification Requirements by State">
+<Layout title="DOT contractor prequalification by state" description="Find contractor prequalification information for transportation projects in all 50 states and Washington, DC. Check application links and required documents.">
   <!-- Title -->
   <header class="mb-12">
     <h1 class="font-serif text-4xl text-stone-900 mb-3">
@@ -78,7 +46,7 @@ const statesWithoutPrequal = states.filter(s => !indexData.states[s]?.hasPrequal
     <!-- Search Results -->
     <div id="results" class="hidden max-w-lg mt-4">
       <div id="results-list" class="space-y-1"></div>
-      <p id="results-count" class="text-sm text-stone-400 mt-4 pt-4 border-t border-stone-200"></p>
+      <p id="results-count" aria-live="polite" class="text-sm text-stone-400 mt-4 pt-4 border-t border-stone-200"></p>
     </div>
   </section>
 
@@ -87,18 +55,18 @@ const statesWithoutPrequal = states.filter(s => !indexData.states[s]?.hasPrequal
     <h2 class="font-serif text-2xl text-stone-900 mb-6">By State</h2>
 
     {states.length > 0 ? (
-      <div class="grid grid-cols-4 sm:grid-cols-6 md:grid-cols-8 gap-x-4 gap-y-2">
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-x-4 gap-y-2">
         {states.map((code) => {
           const hasPrequal = indexData.states[code]?.hasPrequalification;
-          const agencyCount = indexData.states[code]?.agencyCount || 0;
           return (
             <a
-              href={`/state/${code.toLowerCase()}`}
-              class="group py-1 flex items-center gap-1"
+              href={`/state/${code.toLowerCase()}/`}
+              data-code={code}
+              data-active={hasPrequal ? 'yes' : 'no'}
+              class="group py-1 flex items-center gap-2"
             >
-              <span class={`inline-block w-2 h-2 rounded-full ${hasPrequal ? 'bg-green-600' : 'bg-stone-300'}`}></span>
-              <span class="font-mono text-sm text-stone-900 group-hover:underline">{code}</span>
-              <span class="text-xs text-stone-400">{agencyCount}</span>
+              <span class={`inline-block shrink-0 w-2 h-2 rounded-full ${hasPrequal ? 'bg-green-600' : 'bg-stone-300'}`}></span>
+              <span class="text-sm text-stone-900 group-hover:underline">{indexData.states[code].name}</span>
             </a>
           );
         })}
@@ -110,8 +78,8 @@ const statesWithoutPrequal = states.filter(s => !indexData.states[s]?.hasPrequal
     )}
 
     <div class="flex items-center gap-6 mt-4 text-xs text-stone-500">
-      <span class="flex items-center gap-1"><span class="inline-block w-2 h-2 rounded-full bg-green-600"></span> Has DOT prequalification ({statesWithPrequal.length})</span>
-      <span class="flex items-center gap-1"><span class="inline-block w-2 h-2 rounded-full bg-stone-300"></span> No formal program ({statesWithoutPrequal.length})</span>
+      <span class="flex items-center gap-1"><span class="inline-block shrink-0 w-2 h-2 rounded-full bg-green-600"></span> Has DOT prequalification ({statesWithPrequal.length})</span>
+      <span class="flex items-center gap-1"><span class="inline-block shrink-0 w-2 h-2 rounded-full bg-stone-300"></span> No formal program ({statesWithoutPrequal.length})</span>
     </div>
   </section>
 
@@ -137,26 +105,12 @@ const statesWithoutPrequal = states.filter(s => !indexData.states[s]?.hasPrequal
 </style>
 
 <script>
-  const stateData: Record<string, {name: string, code: string, hasPrequal: boolean, url: string}> = {};
-
-  document.querySelectorAll('#states-section a[href^="/state/"]').forEach(link => {
-    const code = link.querySelector('.font-mono')?.textContent?.trim() || '';
-    const hasPrequal = link.querySelector('.bg-green-600') !== null;
-    const names: Record<string, string> = {
-      'AL': 'Alabama', 'AK': 'Alaska', 'AZ': 'Arizona', 'AR': 'Arkansas', 'CA': 'California',
-      'CO': 'Colorado', 'CT': 'Connecticut', 'DE': 'Delaware', 'DC': 'District of Columbia', 'FL': 'Florida',
-      'GA': 'Georgia', 'HI': 'Hawaii', 'ID': 'Idaho', 'IL': 'Illinois', 'IN': 'Indiana',
-      'IA': 'Iowa', 'KS': 'Kansas', 'KY': 'Kentucky', 'LA': 'Louisiana', 'ME': 'Maine',
-      'MD': 'Maryland', 'MA': 'Massachusetts', 'MI': 'Michigan', 'MN': 'Minnesota', 'MS': 'Mississippi',
-      'MO': 'Missouri', 'MT': 'Montana', 'NE': 'Nebraska', 'NV': 'Nevada', 'NH': 'New Hampshire',
-      'NJ': 'New Jersey', 'NM': 'New Mexico', 'NY': 'New York', 'NC': 'North Carolina', 'ND': 'North Dakota',
-      'OH': 'Ohio', 'OK': 'Oklahoma', 'OR': 'Oregon', 'PA': 'Pennsylvania',
-      'RI': 'Rhode Island', 'SC': 'South Carolina', 'SD': 'South Dakota', 'TN': 'Tennessee', 'TX': 'Texas',
-      'UT': 'Utah', 'VT': 'Vermont', 'VA': 'Virginia', 'WA': 'Washington',
-      'WV': 'West Virginia', 'WI': 'Wisconsin', 'WY': 'Wyoming'
-    };
-    stateData[code] = { name: names[code] || code, code, hasPrequal, url: `/state/${code.toLowerCase()}` };
-  });
+  const stateData = Array.from(document.querySelectorAll<HTMLAnchorElement>('#states-section a[data-code]'), link => ({
+    name: link.textContent?.trim() || '',
+    code: link.dataset.code || '',
+    hasPrequal: link.dataset.active === 'yes',
+    url: link.pathname
+  }));
 
   const searchInput = document.getElementById('search') as HTMLInputElement;
   const resultsDiv = document.getElementById('results') as HTMLDivElement;
@@ -191,10 +145,10 @@ const statesWithoutPrequal = states.filter(s => !indexData.states[s]?.hasPrequal
       return;
     }
 
-    const matches = Object.values(stateData).filter(entry => {
+    const matches = stateData.filter(entry => {
       const searchText = `${entry.name} ${entry.code}`.toLowerCase();
       return searchText.includes(query);
-    });
+    }).sort((a, b) => Number(b.code.toLowerCase() === query) - Number(a.code.toLowerCase() === query));
 
     resultsList.replaceChildren();
 
@@ -216,6 +170,9 @@ const statesWithoutPrequal = states.filter(s => !indexData.states[s]?.hasPrequal
   });
 
   searchInput?.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' && !resultsDiv.classList.contains('hidden')) {
+      resultsList.querySelector('a')?.click();
+    }
     if (e.key === 'Escape') {
       searchInput.value = '';
       resultsDiv.classList.add('hidden');
