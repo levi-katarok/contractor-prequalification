@@ -15,6 +15,7 @@ const updated = new Date(lastUpdated).toLocaleDateString('en-US', {
   month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC'
 });
 const home = Astro.url.pathname === '/';
+const stateGuide = /^\/state\/[a-z]{2}\/$/.test(canonical.pathname);
 const schema = home ? {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
@@ -26,7 +27,8 @@ const schema = home ? {
   '@type': 'BreadcrumbList',
   itemListElement: [
     { '@type': 'ListItem', position: 1, name: siteName, item: Astro.site?.href },
-    { '@type': 'ListItem', position: 2, name: pageTitle, item: canonical.href }
+    ...(stateGuide ? [{ '@type': 'ListItem', position: 2, name: 'Agencies', item: new URL('/state/', Astro.site).href }] : []),
+    { '@type': 'ListItem', position: stateGuide ? 3 : 2, name: pageTitle, item: canonical.href }
   ]
 };
 ---
@@ -63,6 +65,7 @@ const schema = home ? {
           </a>
           <div class="flex items-center gap-6 text-sm">
             <a href="/" class="text-stone-600 hover:text-stone-900">Home</a>
+            <a href="/state/" class="text-stone-600 hover:text-stone-900">Agencies</a>
             <a href="/about/" class="text-stone-600 hover:text-stone-900">About</a>
           </div>
         </nav>

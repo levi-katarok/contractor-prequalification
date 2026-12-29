@@ -1,0 +1,31 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { readFile } from 'node:fs/promises';
+import path from 'node:path';
+
+const guides = JSON.parse(await readFile(path.join(process.cwd(), 'public/search-index.json'), 'utf8'));
+const description = 'Find the transportation agency listed for each state and Washington, DC. Select a state for its contractor prequalification guide and sources.';
+---
+
+<Layout title="State DOT contractor directory" description={description}>
+  <h1 class="font-serif text-4xl text-stone-900 mb-3">State DOT contractor directory</h1>
+  <p class="text-stone-600 max-w-xl mb-8">{description}</p>
+  <table class="w-full text-left text-sm">
+    <thead>
+      <tr class="text-stone-600 border-b border-stone-300">
+        <th scope="col" class="py-2 pr-4">State</th>
+        <th scope="col" class="py-2">Transportation agency</th>
+      </tr>
+    </thead>
+    <tbody>
+      {guides.map(guide => (
+        <tr class="border-b border-stone-200">
+          <th scope="row" class="py-3 pr-4 font-medium">
+            <a class="underline underline-offset-4" href={guide.url}>{guide.stateName}</a>
+          </th>
+          <td class="py-3 text-stone-600">{guide.agencies.map((agency: { name: string }) => agency.name).join(', ')}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</Layout>

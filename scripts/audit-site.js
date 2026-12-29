@@ -10,7 +10,7 @@ const index = JSON.parse(read('data/index.json'));
 const states = Object.keys(index.states);
 assert.equal(states.length, 51, 'Expected all states and DC');
 const paths = states.map(code => '/state/' + code.toLowerCase() + '/');
-const pages = ['/', '/about/', ...paths];
+const pages = ['/', '/about/', '/state/', ...paths];
 const urls = pages.map(path => origin + path);
 const locations = xml => [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
 assert.equal(dist('CNAME').trim(), new URL(origin).hostname);
@@ -36,6 +36,8 @@ const titles = new Set();
 const descriptions = new Set();
 const links = html => [...html.matchAll(/<a\b[^>]*?\shref="([^"]+)"/g)].map(m => m[1]);
 const home = links(dist('index.html'));
+const directory = links(dist('state/index.html'));
+for (const state of paths) assert.ok(directory.includes(state), 'Missing agency link to ' + state);
 for (const path of pages) {
   const html = dist(path.slice(1) + 'index.html');
   const url = origin + path;
